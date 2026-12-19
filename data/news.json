@@ -1,10 +1,634 @@
 {
   "version": "1.8",
-  "generatedAt": "2026-12-19T00:31:46.995373Z",
+  "generatedAt": "2026-12-19T09:16:52.528996Z",
   "provider": "Google News RSS via GitHub Actions",
   "status": "ok",
   "error": "",
   "items": [
+    {
+      "title": "Bank of Korea Union Calls on Government, Ruling Party to Hold Public Debate on Relocation... Holds Weekend Rally - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9sbXlXeWlFRC05R19wdXQ3czd5X2szalJUQlh2dDdHNm9UWXZkdjZQSUk5X2RQVkE1SGdaSFQxamFRUDhRaGNQbmZ0Zmp3ZFRqREd3RXFRVDVPaklHT1Brd0wwaGUxQ28yMGtmSk0tSDI0RXlpZ3dtSHdVTQ?oc=5",
+      "published": "2026-12-19T09:12:00Z",
+      "source": "아시아경제",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Bank of Korea Union Holds Rally Against Relocation - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTGViRm8zcHpGeWtOU1lNQWwwb25XMDhxNWVSLXZsSFo4elUxaDc1dWNOY2hKa2V6QS1jbDN5bVhnaWpydXJsLXpVMnpBY2hPMDVDeTlRUVBHUWE4b28zQWdhMUltOVo3OEx2SUtiZ0tQMjRvUTlpY0syU09PcC1VZ3JoVjFNdkFNVk0yb19B?oc=5",
+      "published": "2026-12-19T09:00:00Z",
+      "source": "조선일보",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Micron Shares Sink After Strong Results, Weighing on South Korea's KOSPI - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xQ1hWTm91ZlJidE1jb2o4SXlDS09aekI5WlZzcU5UMWVqbFlXX2RUaXB2ZFZjMUtCcGF1alNMSkpNX2p4MGNXM29PZzkzQ28?oc=5",
+      "published": "2026-12-19T08:57:33Z",
+      "source": "매일경제",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "The Aftermath of Interest Rate Hikes: Bank of Korea to Examine Shifts Among Vulnerable Borrowers - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tamtYTUVBeWJqRTRpSFZQVnd3Q0psVWV5NWxSYUdLaThTcDlPQjQ0N0hBRDlhZnhkSnEyZm5hQ25SZlM1TEFyNGY5a3pydFptUmszZ2djcmIyWE9hOUxvb1Vn?oc=5",
+      "published": "2026-12-19T08:45:04Z",
+      "source": "재경일보",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Bank of Korea Union Seeks Debate Before Relocation Announcement, Holds Seoul Rally - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEM2ZUblVoOGozdVVZZzYzVTFwcjlDMk9rX2E1SUFwMjI4LUFXZl9ZYXFtRkxIVWNRN2R6RWNIX3Fpc0VrMGlnX3EwU2R4S2hfZ3FLWWh4Rng?oc=5",
+      "published": "2026-12-19T08:32:46Z",
+      "source": "파이낸셜뉴스",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Prediction: Burberry shares to outperform the FTSE 100 in 2027 - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQczUyOE51UFVMb2E3VVk1ZmxROWlYOUFvSmQ5aUg0d0ZJaDZTbkg0ZGNyQmZvMjY0TU83S0NIR2g2QVpzVlhMal9OMEZRT2ZVbnpmVEJJS2hsT291NTlka0ZmUFpVaFR4d3ZBN3M3cG56cE5EdTVVMmxVYWoyRkpUbFBuSmdSdjNOb0wxY1hBeXFadU1tUHc?oc=5",
+      "published": "2026-12-19T08:06:00Z",
+      "source": "Yahoo Finance UK",
+      "importance": "一般财经",
+      "market": "UK"
+    },
+    {
+      "title": "Bank of Korea Union Urges Ruling Party and Government to Hold Public Debate on Relocation - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NTEVCbTJ4cVh1RzFzbEowX214cjFKRzJGNmk0Tm5VVU1IRkdMeXRKVFM0X2NuQ2JiTS1EN3JvODNBRXdlZjZjT3RfTlNYdGhGMXFJQkdtdkY1NmdaV3VuUVpRX1FNMngzS0QwVUxR?oc=5",
+      "published": "2026-12-19T07:56:18Z",
+      "source": "news.sbs.co.kr",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Bank of Korea union calls for public debate on relocation - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZSGRMM05NbXlyb3E5czJjczc2U25IdWtmUTFDSnRQRE9wYlFvb0Rfd2NWU2owTThlZEJFMDI2YnBTamdXX0hacU9heW8zN0ZxSFVvS1NOMHpjdnNUZmpUc2UyY0FERGwzUDFRT0FqRlNtU2o5ODduX0xaaTJIN2PSAZMBQVVfeXFMTnFNcmlVcU93Zk1qLXVzXzhCa3RXWXlJTV9HSnM3aXNhbHR6dngzdFpaekRVb01SSnJxQjBVUXctY2EtZjR2eF9HV3dCRFFjaVNQbWEyekt5YkZEVTM0Q2pNZ3RHelJEWGoxQ0RyMzl1ZVVHbkxPSGY5dWxZQ0RsVmxpaVdfSkNsUW9mVWZhSGR1T1pB?oc=5",
+      "published": "2026-12-19T07:54:00Z",
+      "source": "Chosunbiz",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWZFSHNZQ0lnYUVrRGRJdlIyeXJ3S3d4QTFzYzVTRGJBU0ZON05UVHhFcGh1c091RVl4M3paTmtoVFlUa1hleWE1WEhGMTZQaWg0TVY3Rm5SU1d0bHpzUHg1RFhXNXVabXRpS0ZRcGpsaXQ4bUswOHpnUVhhT0hHZkw0aGhkNjg5?oc=5",
+      "published": "2026-12-19T07:50:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "3 Key Insights Investors Should Know About Mobility Global Stock - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON2ppMXF6SUw2WHV3RGpZSW9sLVplNFpWNmJoV25yRlozUmhhOTNZbFp0NnlEeXg3dEhPcW1aSlRTSW9OX2hZeGJ5amxVUlZjNy1najd3MlItckI3ZDhIN2UyTUxhOENnQmVTaHNLcUtlT2xQekZ1YUIyYXRiV3BmZV9WNWtXWXR3dTJEcnlDaEVoSDlvbFhlaE5oLVQ?oc=5",
+      "published": "2026-12-19T07:40:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Kospi Fails for a Month to Clear Key Moving-Average Line, Keeping Brokerages on Edge - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvTW03MEd4Rldsdy1PUUFOZ0ZxYkE5M1lrUG9nLUIzUnlFVDdWUDN2MFBkbkpWVGd3am50RHNPejl6WURWX05jOHFFeXZ5MG53NWVpcg?oc=5",
+      "published": "2026-12-19T07:39:51Z",
+      "source": "bloomingbit",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ2xRTGlzMzVNck84a0tRUnJRTkNKaGVJMk5MYmQyR3l2NWZJbFFNR1FNSUR2U3ZnaFhBSzg3ZHFQVGJ3UzA3anZKRDVTWnZBOUVrMDA5QzZsRlJ6THEtR3JTQ0xxVzB1TFF4czl1M19MZWxGMGZFQm5LUTlsU0FORS1PcDB4a1ZvUDJXaXZhaTVqT2hVdHc?oc=5",
+      "published": "2026-12-19T07:39:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "KOSPI edges lower, Seoul apartment prices fall as wait-and-see sentiment spreads - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5GNmQ5MW5hVWhqbjQ0WWVyeE1uWHBUX0pTa0xHdUtoRmJwcnlfUjA4NlFqVS1GSHlCM0FkZ3dWdXplWm5HWUtjNldVcUtPbW5BUEplS2pyMF9PZ25KZGVkaEpn?oc=5",
+      "published": "2026-12-19T07:35:04Z",
+      "source": "재경일보",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Bank of Korea Holds Joint Meeting With Emergency Committee, Staff to Develop Strategy Against Relocation - 뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50QnZRQXJvUDBHUHJMU29lQ184ZUxTSFBFVjBPd0syNElWNC10RWx3RFQzRmdKVmZ3NWx5OHd0eXZlRktqTVhDcWhVWDZEWmNVSkFubw?oc=5",
+      "published": "2026-12-19T07:17:56Z",
+      "source": "뉴스1",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "BIS on Bank of Korea Move to Sejong: \"Central Bank Independence Protects Monetary Policy\" - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ONDhuTkNmMFVjVjVmRHNwbV94VHBCc2kxczd1dVMyc3YwQUhEcWF6NXRyekZneTZIenNWcEljdjNZbGFLN3c0b290QTduWFhBWjRMellCdkJ6MEN4ZjN1Sm9Kdmw?oc=5",
+      "published": "2026-12-19T06:59:42Z",
+      "source": "아시아경제",
+      "importance": "重点关注",
+      "market": "KR"
+    },
+    {
+      "title": "What Warren Buffett Would Say About the Micron Earnings Sell-Off (Hint: It's Bullish) - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzJlS29reEZsSk1zRVpzeVBRSG83eHJGbWxyLVBUTEU2aXRyT0VYWGtLNUowWkgtTHBCTDd4RHA5X0l3UWN6U2V1VXNYNFB3V09yUXBPdmpNMFpvX01XWUVZLUxhNWctSDRObHpwcVpWQ1I2UXNpTnN4azQ0dkxGR1g0ZHczSXNlNE45V2g0TjV6WVp4bkI2VFgwZlpKNHFJVlhGYUFpczY?oc=5",
+      "published": "2026-12-19T06:50:00Z",
+      "source": "Nasdaq",
+      "importance": "重点关注",
+      "market": "US"
+    },
+    {
+      "title": "What Warren Buffett Would Say About the Micron Earnings Sell-Off (Hint: It's Bullish) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTDRuVzJuSXNaQmFKcWhUZmhBdm4xUnVDY2tDLUVlOU1hZXlza1BOUFlGaThidUlCVzkxdVBmczl2c29CMXdndXgtazl2YTJXQWF1Z2pzemhFeFV2ekt6RXYtZVJWMjRfRUJpT0ZsRGs0YW1JR3lBcXFnNF9QUHZHVDFPaGlsSDVBQXhvMEo2azlhX0FQTHdiM1dyeWlOYmNUUHc?oc=5",
+      "published": "2026-12-19T06:50:00Z",
+      "source": "Yahoo Finance",
+      "importance": "重点关注",
+      "market": "US"
+    },
+    {
+      "title": "3 Key Takeaways Investors Should Know About Bridger Aerospace Stock - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYll0TTNHejJyRTNJSjhqSEVYdFkta0lxbDhfNVFVVF9QblhrN3ZtWHNtcVphd3BsLVdrbVR3NTZtcXJ3azMtNnE2a0E5NDZocUxLNTBSZnJ5bENMQjB6ODJ5Wjc5VmxSR0tQTHQ0QVlKS28tQ1hheThqaVpCNVNodFdENTYyUFZoczFmQko3czZWeWRRRldCYTVKckNrOG9h?oc=5",
+      "published": "2026-12-19T06:35:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "What Warren Buffett Would Say About the Micron Earnings Sell-Off (Hint: It's Bullish) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaExBOHFXVWJNTWtzbE5NMUtQYTNRV2JfcFRUMjRHTk5NakQwUkFDS2dRMkw1NGZoODhIV2RyTnotcUNwMzJBTVFXTWJWVkdGcnJFd1dlcUVibHp2YVdKZ2I3WG1TQ3dhVkVuTlZuSDhjM3hYZ3U0bWktcFZvMkg5cjYxWDY3bHFRZkpjSUpZZ2pNbmQ1al9QakZ1Tm00bmg3X01KSm9OcjZkU0E5aktnS0piTjZoaWJMZGZnMVZReHVDVVE?oc=5",
+      "published": "2026-12-19T06:30:02Z",
+      "source": "The Motley Fool",
+      "importance": "重点关注",
+      "market": "US"
+    },
+    {
+      "title": "[2026 Stock Market Chronicle] March: South Korea | 12% plunge in one day, 9% rebound the next… KOSPI halted by Middle East shock - www.theconnectmoney.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jeXlRNjQzSTJQbHNKM3p4a0NqUFliU3NLX21JV1Q4WTZoQzFfVkVyTGVmN1luaV9GVDV6b2RaXzVMZUpvX1ZjWVRINlFubmJIVlJHd0ZNejNFUXpDR3p5bw?oc=5",
+      "published": "2026-12-19T05:15:00Z",
+      "source": "www.theconnectmoney.com",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "[2026 Stock Market Record] March: South Korea | A 12% plunge in one day, followed by a 9% rebound… KOSPI halted by Middle East shock - www.theconnectmoney.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQb0QyNFNwUkVXZHdua1BRX1BlaExCVVZXRGlCcTM1bXJiekxFUDk2VlhRREpuM2tzSFNfZW0wdDhsY3p0MC1SV0FZSFRNbEhrYzc2bkFaVW9rblFBQkExWA?oc=5",
+      "published": "2026-12-19T05:15:00Z",
+      "source": "www.theconnectmoney.com",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "PPP likens Lee's call for Bank of Korea cooperation to Stalin's forced deportations - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11TGRRQUZwVV9QQVdkOHAtUWhxRGc0N0ZxcHhoWkxJeUNESnhVX21lb3JmeUliWTZxWU84SUhLdGFKRjVpZXVqMS1kQ21JbDRqYjN4Z2RqUQ?oc=5",
+      "published": "2026-12-19T05:01:56Z",
+      "source": "헤럴드경제",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "SOAR AI, Inc. Dismisses Independent Auditor and Re-Engages Elliott Davis - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb2hZcHRDc0lSM21JQzdfVzRFajg3cDdncWIzLUthRjFFRkxXRVZ3REJWQ3FEQ0tERk9sRU1tbHFDNmFwRHdCUVBIQVhNemp1N2lBTkRNRjNyLTVqXzFZNlhPcHBVNkRpU1FKYkZsQjlPRlhPYkFET05MWklJek5fNHBIak50UlJia1RhMzM3cC1BaHpxX3lDTDZMcVRvZ3RLMi1Fcw?oc=5",
+      "published": "2026-12-19T04:58:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Bragg Gaming Group Inc. Receives Nasdaq Notification on December 14, 2026 Regarding Minimum Bid Price Deficiency - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVoxNlExZTQwZzNqZ1loOHRiaDF5ZVhPSVdjLUhqTTJ4ZG8zUFNLbVJwQ0FsV2ZfZlFqeUduQ2JoREJTRXd0dWl5cngwa2IxalVYMkpJY2t2QmhUN0QwT1AzX3lIZjB0bWkzN3JVNlM2d0Z6Y3BmejFSbmlmUUN1eF93dFh2Z3QzV09oZ2RrRHRTM0VDVnI0eG93eDRuc0p3YlFUeW00bUUzYnZta1Q3RVRsY29OOUFhWnR6elF5aw?oc=5",
+      "published": "2026-12-19T04:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Hess Midstream LP Enters into $1.5 billion Credit Agreement - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeGo3YU9fenQydm9LeXRDemZ4N3NHM0NQTHRQTlFkU2V4STVHSUhfRF82UFVlbkpvQ0c2T2RrRl9CY0x0cnBBaU1QVnFLaWZRbHVpZ3hkblhULXBRbGwxTkhHSENFRFNOWGxQaEJUcTZYYllmdzFPdFRudm9VSk9rYUhaV3JLZDZMZTZIbg?oc=5",
+      "published": "2026-12-19T04:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Nuvve Holding Corp. Reports Voting Results from its 2026 Annual Meeting - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbkVTdkdGdnRPSUNRUVpTdWtWQ0h2cmpabkZkdTNmVS0tWVU0ZXVzSFpKMWlCc0ZjNjhmQ1RoSHp5UHd1dmVmY2tnMmJjY0UwNExQaXJ4UUttUGRlYXRaUWNIM0FvMXpEb182WGJRQW1uaEZRV0FuQ2pZTGhlNmt6bmFyR2JiejFMcXYzMXRrLWtFWHAxb0tDOGZRTG5PUQ?oc=5",
+      "published": "2026-12-19T04:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Pacific Booker Minerals Announces Name Change to Libra Copper Corporation - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTnluTXhKTUQzOXlxZG1iMjNJc2VINHpkR1REVGlCcnR0UTJERWo0NE42cmw5OFgwRUlrd3JuMFotVWhOaEJhTjE5MU84WW5VZ05aMWpIX0QtcG1KcVpreUVMeXJHQVVGSFNUdnZXWHc4aWVWeWthaFBTUmpsX0JuLWdHX1FlYWRNTzh0d3M1SHRidW5vLWlsQnhuUXF1WUxTWTZQaQ?oc=5",
+      "published": "2026-12-19T04:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Scholastic Corporation Completed the Acquisition of Cottage Door Press - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVnVWbnpmSkNQcjFtSWdSTmxPYmFPY2N2SUpSMWYyaWt4cGVYWC1IcEdqYnZBbkVUSnd3UDFwLTFJT0I2WmdRRUhmbGU1dlJLMm5KM1lYY2Z6MDBPVExDN2RaRGFDanY5cEJHdk9VdWQ0WjNjRktBNFlMT2FsemRVU1VET0pXeEQ5bHgxaEFGRkVjMExZVFdUdTB2MA?oc=5",
+      "published": "2026-12-19T04:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Prelude Therapeutics Incorporated Announces Pricing of Public Offering - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTmprdVczU0h6d1hpU2lPSXVCRXQ1UDB1RDFYbVphZGgxX3pEWGRZblJPLWlhMEg1NUpxblY0TXlZV1NBbnFnR0t4QnJOajFKXzBVMG52R2hyOHEtYWtOVC0wSTJqWVhUQ1hfQzlFNnBnUkJNQzRJd0hacjUtb2dsMVJUOFBmRzFkSDlvWExWOVJadEsxYmVsTDEyVGwyME5n?oc=5",
+      "published": "2026-12-19T04:28:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "China Stocks Close Mixed as Relative Calm Engulfs Markets After Period of Volatility - www.citynewsservice.cn",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ1FYckVmYkdoc1NLdEhCOW54SjN4U2pNOE9wdnlIcFFEb3JVamYxX214MXVQcTRGbDFiUU1CaFdqS1ZGQmg2R2xZdDdoNmktQnBFRHd3OVdLUjNQbnJfSFprUmdxZUYxWlQ5RldIdDlPOWIzZ3RGZkZra0xReDBjeFpWTjROT09rajB0Y2FjZ0JMQjVmQ2duanFNMG9ES2d5S0hiTXNvd3d1SzREWlVWNzdqalc5T2pvQ0NmdGRHcGJIU1VPV3FncVFsTWNfRUNlWFFrSUVTa3BRRWZoa0t5ZElHaDN4RkljU0E?oc=5",
+      "published": "2026-12-19T04:25:07Z",
+      "source": "www.citynewsservice.cn",
+      "importance": "一般财经",
+      "market": "CN"
+    },
+    {
+      "title": "Opposition Slams Lee's Push to Move Bank of Korea Out of Seoul - Seoul Economic Daily",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa21lbVNUUWlPdzRwUVR2akt5RW5fbk1uUk9nZnNhQjBZQkpmcHdjOVB1bWhwWWxzQ2dRc0NRdFpUTmhkSFhDQTF6MWVkQ1dKODBLelRhSWRTRWFEcnVKWjhGNGVEZXM0dHJNeHZ5VHF5cnJPdE5Kakt5LWZWUldtc1Z1U2lvX255RWdaQmNxam1FQ011RXJHYWNmbEpjUTA?oc=5",
+      "published": "2026-12-19T04:19:19Z",
+      "source": "Seoul Economic Daily",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "DS SMITH PLC (4LQ9) Bond Price and Quote - London Stock Exchange",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NSkRyWms0Z1o0SDgyVXFOOWkwRjNlQmhvQ2t2YXhHbUdyY1R3dG1OZFlqLXRnWVhkOW4tNGhBVVh0RnViZTNYaHlxOHFSQkxDOEVHRXFSWkVZNWExS0c5ZzV4d1BUT2txNjRFMUxpSzA2eHlDOS1R?oc=5",
+      "published": "2026-12-19T04:10:19Z",
+      "source": "London Stock Exchange",
+      "importance": "一般财经",
+      "market": "UK"
+    },
+    {
+      "title": "Stocks Finish Sharply Higher on AI Exuberance - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84d1dtUmJRcm50U3NMcjFWQ2ZsM0Ewdzk5SEp1MVg5V09EU2dmM2gtMTUzV2xMbHJqdXpObWNvYlBMeGFHNXNOcm4xTXlOS3hzX3cxallWc3paU0luQmlaTVpFNlBoaWo4WXV0OE9rYTJXdVNoeGVtVk5IeWhFRnc?oc=5",
+      "published": "2026-12-19T03:51:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Darden's Q2 2027 Earnings Call: What to Know - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjNFVlhmaFJwNjF0ajQwbWs5VHVjemVOeE5XTXJWLVNWTkJoR3M5THVLVjQweXh0NWpzNnpudS1lalZSckdfR1VtbWNmTy0zN3hoSEtDX25VM2RyTHdnemh4QTM1REVmV2tTeklhaEg3bXg1X1ZyVk96ZGIzQTE4RnVwa2JpbTZFd3QyTGVUQ1RVVzdlM19kMGtfMGsyREE?oc=5",
+      "published": "2026-12-19T03:49:00Z",
+      "source": "The Motley Fool",
+      "importance": "重点关注",
+      "market": "US"
+    },
+    {
+      "title": "CSP Inc. Reports Fiscal 2026 Fourth Quarter and Full-Year Results - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWXIzS2YzTjZJYUlzM1QzUjVoMFhId0w0MzFKdktFNU00QWg1LVRiWXdvQ0QtSkpmMXRuX3dUc0ZqSWNIakNlcHg2NlJvNi1SaU1sZE13RmlFczFYbDhZUWtZYmk1NTRMTERybFFnQWlXTGxKSU1CWVExVnVkYW5ocjEyby1NdXZPY09CelBoRm0ydmhrVEZzMk9Ud0I?oc=5",
+      "published": "2026-12-19T03:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "3 Things Investors Should Know About Skyworks' Earnings Call - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEZQT3B2Ql9kM0s2Nm1QeF83aElyUWVyRjFDcG9kZURQQ2V1Vzk3SFpNdjZmd0RUdTc5RF94WkNNcHVtOHVKYzUxZ3VfUnNFREoydXRWTjMyTzFrUkFzY0JGRmNQN2x3RFhlVlJZVlhxX1pEdzZiTWk0QnJrdUxYZ1pkNkFvR0lZVjZjZEFWeXBMUzFNZjI4SW0xaVpLQmw0WHc?oc=5",
+      "published": "2026-12-19T03:42:00Z",
+      "source": "The Motley Fool",
+      "importance": "重点关注",
+      "market": "US"
+    },
+    {
+      "title": "Daré Bioscience, Inc. Receives Nasdaq Hearings Panel Grant for Continued Listing - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWWVwTVhvTzR4YWIwa3pWTUd6Yks4OHkxQzloMnRyMXNKZ056LUtwS3I0ZTdld2c4djVaVkVWQkZhTW1FTkFhWW53Mmxma2xhNXBzNGhSSWgweFZ4eDltYWk3TlFTZHNyVnhxZXpTRW9XRklWR19xSmN4SEpDZmZFcFJDRXRVcHVIWm1BazBZWHZaNjN4NzMyY3pvVjh5S1Y3N09YUG1fUW04dw?oc=5",
+      "published": "2026-12-19T03:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Aptevo Therapeutics Announces 1-for-9 Reverse Stock Split - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZWtRYWVjTGpMbklLQXd0Z2xvM3c4NEswUm1UTEZ4UVJWNVdCcElkMEh0RTVveVFDZXkzWlFXZTAyZDV2WllWZ1NsLUJBYUxRd0FUWl9OQWFfbFZmTHZ0c19ZelRlYklLTlpBX1F1anNEaU5yZ2RoZ1RxUkVIRnRWY3k3dDVfWGhhUGRoR1Z3?oc=5",
+      "published": "2026-12-19T03:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Digital Ally, Inc. Registrant Kustom Entertainment, Inc. Issues $1,000,000 Promissory Note - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmgyQzhMeGp6eTBDYXkxVDJUdGFaMVVTdzg0Uy1zSGlRRzJPUU5nRVlpei11ODhsQTdwUTNsOGhfWmtpMmpSYmtnNjFJU2RIeVpwaHBsaEdpeXpZb25xUFZnRGxRTUVXeU91ZGZXVi16ZmFuUzE2Ym5QTjRZaU5aX3RpNko3MWpSRTZvVl8xSWw4SWhrcXdGV1h5aGw3a2VrU0pRa1VIcWMyUTNjM3FFMnVHU1hKQQ?oc=5",
+      "published": "2026-12-19T03:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "President Lee Urges Bank of Korea to Cooperate With State Policies Amid Backlash Over Relocation - SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBWamlpUU9ha3ZrYXZMeHNCOXF1blhDbTJ4cU5OUE9YMTZ3REhoV3g4bFhydmRYTnBVNjlZaWgydE1xUWFSN2R2Nk1xcFNyV3ZhNDlsbzhybWNkWkxjeTE3ZURoXy1TcXpJT1pTbTln0gFmQVVfeXFMTWlXT2ZsdjNsNEwwT1RhNjVQQndXNjBCVjlFYVpLdGF6aEVLckZxaTZQLVFGUkFFSnlIU3g0NzRZeV9sTngxT2FBMlJzcVFrRDRGUmIwREFlNjFHeHUyUVNsWjJPNDJB?oc=5",
+      "published": "2026-12-19T03:34:45Z",
+      "source": "SBS 뉴스",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "KOSPI Stocks to Watch in 2027: Samsung, SK Hynix and KB Financial Lead Broker Picks After a 40% Plunge - International Business Times Australia",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmQTRDT3dfbmpyd2J0LXZ1OTF5bDU2a2dfWEhOcndMeTZRV1c0UzlEZWw4eEd3Q2c1WEg1UlZYSTNobktZU1AzSDRheHJjdmY1ZHk3b0FVZWFtM3Y5TmZqU05ScnRKWWRyeTU0ZXdjZlpVdjJqZmxoYl83TQ?oc=5",
+      "published": "2026-12-19T03:33:57Z",
+      "source": "International Business Times Australia",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Knife River: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMUNkSlVwM3FrZzk4alBxQnVlT3FQTEptM04tMDJWNmliVFA2bjI0S1hkV25kVFc0TnYwcUxZX0pZVlh5VGtubnBwdFgzRURfc0RQZFZvNzZzRGtEM2p6elpkbGMzQTVjT2JVdkUzaFphT2xiS1JmbF9zRW13Y1hlSG9rUXF2UQ?oc=5",
+      "published": "2026-12-19T03:24:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "LOBO TECHNOLOGIES LTD. Closes PIPE Financing of US$11,000,000 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVZCNjVtOFVfemN6Nkh6Wm5hNkxRYWhNQjU3VDBlZlpoWkpieXh5OHVWVWVUWXpDNTg2aXF0MUM1Qk83aUxpUkdXVzI4WEpuTWp0bzZzQjVZdEpKTFNUdHlTQzNHdGhyQml2clRTMkN1enBHTFd2SE9Ndjg4akxzbGl5c0pKcXZROWxjTXRhNDk?oc=5",
+      "published": "2026-12-19T03:18:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Boqii Holding Limited Announces Departure and Appointment of Directors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ1pVRjM5RFJSQnpsckhHbHdRQmtmSWhWdWk0akRTYmRqa04wVkhDMzlXUEdsNmNxaW1sSTdNak1NaWtlNjJaWU52Rk9IYmtFZVBZN2M4YTlCRFN0N2RxeHd2a2JGdnFQTG5Oc3hPVkJPX2dMdFZaZTVaeExWX01EQTFpZnI4dHhMQVpUc3NpR010VTVTanRVU1VlWUI1UWZn?oc=5",
+      "published": "2026-12-19T03:18:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "NRx Pharmaceuticals, Inc. Reports Voting Results from 2026 Annual Meeting - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNanVVWUgzNFhBeEtGS3NienpNTmpsVmdDRnNDb1ZBbzBJU042QkNmaXU0SHpkb1VLX2hqUkJHQjNIakdPUXFkUXpHY2JQb1c0cm5OalhWTVEtaDNrbTdrVGF1YWFVSGN6dTQyR0p0Mnl0UFpacENraFdLa0tyY1NubEZHamlrQTFBSWhjcE9RZ3pMMTdsT1JpSW5la2VwOUk?oc=5",
+      "published": "2026-12-19T03:08:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "AppTech Payments Corp. Enters into Warrant Amendment and Repurchases Warrants - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZzF6eDJtZHhxal9lOERvS1NIYTFPektCMlJKR1RYTFlNVWI2YzJqb1hjRnpnb1h5aFdEWllUSHNNVHJQUGlOVDFmOEZMSTlRV1hpdzRFbWQxRndLSWs5c2pIcFVNTmFxYUF0T051THhkYWxHWFhsdlMtaGRNNDNQTVpLbkNDd3dWbV96OUhMWWsyOVVHRWVmNlZOcmZWMHY1dTlGNk93?oc=5",
+      "published": "2026-12-19T03:08:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "1 Major Red Flag for Apple Investors in 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBrNHBCNTVUelFadl9PS1Y4bHN1ZlBTZ2pRSG0tNFh4b2ZReGZ5WmswZ1dhTVYtTGJqQmR6aDQySXpuTjRMYlB6bEZwd1lFS0FKQVowaGhHUk5STlRHaWZVQlpIM2ItUnVic0NPYkdhdndVSUx6ZmctVQ?oc=5",
+      "published": "2026-12-19T03:00:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "INNOVATE Corp. Reports Redemption Defaults and Enters Into Forbearance Agreement - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbUJLeWdWdVprNXdxWXJMOXRWZV9sTWpNQ0JISEE4ZGhsNkpJU3NWellmYk5idGc1QzVFRzZYTWpHTThNYlZDUlRLZm5jZHRHUXRmaEN2bHVRTXZIS2l2ZXpxQzQ2U2xfSjZqT2hSVDVEbWtlU29rR29qQzk0RllzSXZNak4xYzZjb0s5ZDViUFZSS1hIWk1BXzVtSHE4RVlhYTUxVnF1VE1jZw?oc=5",
+      "published": "2026-12-19T02:58:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Banco Macro S.A. Reports Relevant Event Regarding Share Acquisition - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQWFNdHBNVDJ3bDVjZGc1R2duWVVKSFVraS10ZjhxUGd3OFlzY0hRSkJ5c2NubkJoMzd6TkhNZWR5NmVxWXduRm5MbEFybjV0YzVjZWRacUcxQU5TNGFJWW92T3Rnd0o2UXNRb1RBTWVrYllrOFBmMVlSVDBBU0QwVmEybzJwYkNXSEx5NmwzTnE1b3NhNjFoVTlkSDNQMy03?oc=5",
+      "published": "2026-12-19T02:58:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Bank of Korea asks government to postpone deputy-level F4 meeting - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVODZOTE9ZUmlQcVBNZzllS0RhS2xnQm5ZRUZlWU5zZkxWek1vOUx0aVJaRXR5VWJJd1cxWWVCdG45bUlOUGF4TDdRNlJ6a1N2SkhOT3I4aw?oc=5",
+      "published": "2026-12-19T02:57:04Z",
+      "source": "헤럴드경제",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Aterian, Inc. Announces Executive Resignations, Leadership Appointments, and Nasdaq Compliance Update - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnhjMFU4cno5dXJBamhsdHNqZWlDZ2tNUzRaZzhUTnVWblR4QjYtNGxfUFBuZm52Y1VZUmxxNTZWNlZlX0M3VUI3cGR6Mm1WY2lHWGpOLWxCWUhJcW1PS0RhT2RVSmhndFVlcmo3LVdZdnU3YVhoT0hPWU9nNUZVa0dyS3NKSWNrY3ZlM1o0LTVlcENDSk41T2ktazBtS2l4c0I4TDVEME5idDhQSTN0bjRLYWRUVzM4VlJNWnlDTQ?oc=5",
+      "published": "2026-12-19T02:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Ethan Allen Interiors Inc. Reports Executive Departures - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVWlnTEFLdGFxYmlwajJaWDgwQ1dlbE1WTFFBS1kxSDdoNXo1SXpuNzlncVRHNEFIdmtDRkxEbXlCMGdkeWZLXzBCejZtUzVfUG1qRGZUZkp1MGoxakFqSnhjX0ViUE83SmM2RzdrRUQ2Wlp1TmY0OHptZkprOURfeEZKdEFHVEhJRlVyaUx0WQ?oc=5",
+      "published": "2026-12-19T02:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Telomir Pharmaceuticals, Inc. Received Nasdaq Notice Regarding Minimum Bid Price Requirement - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU1ZzNDU2YzVSeG0xQ0VnSTgxcE9FaGdUeG1xUEhjZGx2YVhrMV81bE82MmdCN0pjTlNGaG1Ib0REQXFFSVFQQVVmMTNLcjhobnFGY1htNjZWVWh3bDRpM1lETWN5VFhlX1NMVGFLWDlDZFRjbUZhSUR1ZERxZU5NamlrRFlTS2gxTHBtZnMyRm9VOXY3Yi1pQmVlME9jZDVRbG1iMXpicDduTFNnV2JjdTBEOWhpMkZLS3Q3cTZXbw?oc=5",
+      "published": "2026-12-19T02:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "CB Financial Services, Inc. Announces Retirement of Director David F. Pollock - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb1h3TTktc2RYREtlTXpLWFNLdHpHMVp6amhtODhFS0xTcU1XVzZlZnFJTUtBeW1sTUVCdjg2R0w1Mndtd1JWVFJxVzM4dmUzMlZMdHlUalBpNXVnN3pUd1Q5WXJIWmNvc1lVd2I1UXNyVkFSVlhZSFFPVFNHWG96Z2xSYkh0ZGdMZW5ocW80MjhqajU4VDFQSy10WVJNWnRlMHFteE5R?oc=5",
+      "published": "2026-12-19T02:38:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "VIVENDI (VIVp) Turquoise Price and Quote - London Stock Exchange",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xa1N2Y1lHQ09vLURScVc1Z3ptYndPVFN0alpJbUZLa09YOHNBdXZ5bDBIWDJYam1rc0EydzdMaTlMWDAtY09uSUNCZkZrUURkMmRRdFZ1Tld5cnQtMlBpcXlYX25PTG9MSk9Vd1p3eU5TVjhwTVE?oc=5",
+      "published": "2026-12-19T02:36:28Z",
+      "source": "London Stock Exchange",
+      "importance": "一般财经",
+      "market": "UK"
+    },
+    {
+      "title": "CarMax Stock Gains Attention After Earnings Beat - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONXBVNzYzODVXa0hFRHY1MlFoVlNHVmx3SjlaNmtoMGRWQVVfTXZ3V0cyeU90SjVNa0NxZG1jUklvYWJObXFFR0pROVM3cWdWbHFNOVIycVlqNmFGOG93QkY0YmZITG9teDVyX3lhT3VZeHNWdlc4ZGV4dFJnVTNjRTZhQkQ2MmpvbWZ2NlBYSHlmU1U0cTNzOGtQd0txS0VaTmpzUg?oc=5",
+      "published": "2026-12-19T02:11:00Z",
+      "source": "Yahoo Finance",
+      "importance": "重点关注",
+      "market": "US"
+    },
+    {
+      "title": "BellRing Brands, Inc. Announces the Passing of Chairman Robert V. Vitale - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcENkaGZ5aEFoY1pRcHE3ZHg1TTk5eFJIVF9NWEhKeU9NYThwQm83ZkVYbnhJei10MFpscFBvRDVjS0VrU1l5UHl5MUtOcXJlcUlGbGR3bENoSG1yVVlVUmVjQ3hoSFdNX3kycWpxb3BMYXRnWE1ROFBETmxyclhlSVQ5YjhTck5MQU9VbVBMM1pLSVByb1NYZjNB?oc=5",
+      "published": "2026-12-19T02:08:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Kospi Reclaims 5,150 Despite 11th Straight Day of Foreign Selling - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbjV0bG1uR1V6ZERvQ2xKQ0ExaldQdDBHNWRXeGlJLWNaR2VWc05zX1ZEbHRoQnlCa3NzaWIwUmV3ZktwM2pvU2ViSVMteXplQzNWYg?oc=5",
+      "published": "2026-12-19T02:02:55Z",
+      "source": "bloomingbit",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Valor Energy Inc. Announces Board Resignations and Appointments - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNVVic2VCb0dqZ0N0YXdYYUluYmRLeGdONzJ3ekd0N1pENFkzZVA5cmx6aXhYX2k0bDFvTk4zZGd4RGp0eUR6eXdtWmw4N0dlQ2JKcnNsYUl5ZUMtUXVkVHg1Q2t1YWd6d1BRYnVxajhpd3ZTVmlneFgyekdPU0hqQzJTZ3ppOF9LemNlelVEREQ5eUFaWWRpdkZ3?oc=5",
+      "published": "2026-12-19T01:58:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "bioAffinity Technologies, Inc. Posted Presentation Materials on December 18, 2026 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdFQwakV0T3RDLWxsTnlGRFBYRldrVnBfdV84S3NiR041V0FiRndxT0kyZXRPc1pJQTRSem9HVUZVYnp5NkRIRXJ3ME45eVh6c1RDZWVibXJxYlVWUUQ2aUw3aVZSZ1d0SzNwTXdtRkMyV0NBS0UtN3owLXZEMWItaE04NzV2bXcyRVpuTGMtNklJVDg1WTFEaTNjS2RSemxOTFF0T1k1Wlg0WkU?oc=5",
+      "published": "2026-12-19T01:58:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Greenwich LifeSciences, Inc. Reports Voting Results from Annual Meeting - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYXJIVjdObFUta0ZKYjRUZlRtX3UxUlFfLTJaMjVsak9GcjJtQTlVcXh1QU1QcGM4bjJwV094cWRLN2FkZTlsaWFNd1laR1V1YjlnM3dXSXE0WElYUk5hRnlfM1RrZWZaX0ZlbUM2NHNjYlc2OENHX2VZSzUwc3N3LVkxOUxLZm9zTHdsbWpBdmN4Sllqb19xTmZDU1Y?oc=5",
+      "published": "2026-12-19T01:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "TIM S.A. Announces Change of Independent Auditors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQTVONzZuVU53eF9IN0ZIekkwMkl5UmtveWFsS0dZRXpjQ3Ztc29QOFRrYXdnam9mU2xQeDlCT09wTmJycTh4cWY3dXh2aDZXNzJtSzBhZ3BCc2h6U3llZ3ZEZV9lWnlPc0dBRUhDVVY0U0pvbHlwNjJra2xKUDY0SzB3?oc=5",
+      "published": "2026-12-19T01:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Ascent Solar Technologies, Inc. Enters Into Second Amendment to Lease Agreement - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdkZMbFFwV0w0MjRNdzRZcXEzOUJST29IRzVoR0M2bHp1OGdoVTk0TUVRWlR3WFFwZTBETEtfSEsyU1c5WVRZR2VCWlVnVG5ab1RwS3hhX2p6M3lyOTNDZDd4QnBIeDVfYTViRTVyczN2V05NSHJOT3BVWG9IdzBKVXh0ZVI0YzVnNDFVR3hpOXZHNGxIVUZrRUFDNGJ2c1BjNmFZ?oc=5",
+      "published": "2026-12-19T01:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "E-mini S&P 500 Quality Index Futures Quotes - CME Group",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNamVYUVBMTTVGN3o3d2lzU0NvVEdEbTZMSWo0UkQ4S01UaXc3Y0dqM0ZJQnB2YlFUYk1BRklfNkJ0UEVFRTVQWVZNNlhNaEJzSFVkSHN0RjVUZnlQOEJjNlNWeFAzNHBScDlUS3M5eVB0QXZRdk8tX3U3WmtqMEV6QjgxeXZVUnkyaVE?oc=5",
+      "published": "2026-12-19T01:38:39Z",
+      "source": "CME Group",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "MEDIROM Healthcare Technologies Inc. Announces CFO Resignation and Interim Appointment - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcXZHN00wWWZLOThpbDlTTkZkRlZ1YlF6Z0JCdjU1VmtsNmZ0bDYzbzNTbzU3a1dIeC1qRU45RFlVclpRQU4yTEdoMTI0TGRWYlJ3TjJ1SWNhWTNnTHBnNkdnNDdFR3ozdi1YcC1NejNBUy1Ic3o1cEE3aXFmRU96NjJGdnp5YUtCX05wNXZGOU8xdWNENzk5YzZWeS1OS2htWlFnLTU5c2dra1pqaDZtLWxTQmhLWWg2?oc=5",
+      "published": "2026-12-19T01:29:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "23/5 Trading APAC - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9rY2RHZEtpVjVpU0xIUGxxOUN1VTh5Z3lMX3dPZVUtUVZ2ZnJJTU1FMnV2UzhJMDRlcGVISUZ3VWVWZm44MnozWmo0QmJJWlVSSUkwMjNEVW83bDRJb1lZTFUyWjc1WTF5anc?oc=5",
+      "published": "2026-12-19T01:27:59Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Ero: 3 Key Takeaways for Long-Term Investors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlWkJpb0szZ1ZrT1Z2RjRRY2tIMFBqOWZCdWVfQndCTnFLRDJKXzZFeXc4WTJmZnFlUFF4eVp3ZjdON3dLVDM4a0JQSnVpRDFsNUNQQUFhU1pzRFJnNGxxRlk3dkhwTW5IMlJwampVek0xclRTb1RxczE1dw?oc=5",
+      "published": "2026-12-19T01:25:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Token Cat Limited Receives Nasdaq Minimum Bid Price Deficiency Notice - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWmdhZGF5cUN6Ul9kZEtOamJVX0RneGJIb083LVpFdkNxNGs2dUFLeFhOUnNXMmhlejlyNGt6UUFMeUg4ci16RjRtRlp2MThGdUlkcG1DWFNzbzg1djBZYjFWYy1vZFZvQnBpOVlfNVRDYzhyTnFWTWI4LVBzWVpfZk43bHpvOWpDVUhzbkVmZU9nZHVYX3dwekRHVEZPaWFaNmRn?oc=5",
+      "published": "2026-12-19T01:20:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Warner Music Group Corp. Enters Into Employment Agreements with Key Executives - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEpZR29PVXVYT2MyLVQ1eENseFBYVlRJWkthaVlhbC1nT2tjaERBSVc1RlNYeURBaW5ZU3NLUlgwZDBKRVBhTlJQU1FkRUJWTHpnS2I0ZW43WVN5VGcwRDJUQnlFT0o5OUw1cXlrZlhtRTNEQ3dDTFFxb0tTcnVSVkRnMEFfRmRDRjlfZTRYZ3h5NWlxc0dVcW1PTUswQS1I?oc=5",
+      "published": "2026-12-19T01:20:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "\"Relocating the Bank of Korea and Public Financial Institutions Will Weaken Seoul's Role as a Financial Center\" - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qdVN1Nkl4N3piVWRTeUxkNldVWTU5M09EX1V4NFZObDlhTzkzaTNCYWJoN0tkY3pydUJqUkNYTEt4S29VRFgwZWxyZkFLVHpMUE1JTHpBQjlnMEFsTDNoZko0WUU?oc=5",
+      "published": "2026-12-19T01:14:42Z",
+      "source": "아시아경제",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "Acumen Pharmaceuticals, Inc. Receives Nasdaq Minimum Bid Price Notice and Reports Phase 2 ALTITUDE-AD Trial Results - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTVZiODJkQXA0NG85TnhzSWNINDBaNkFIQTREUWZ5eTQxaUg1LVo2MmUwZVdoV1picFZpSFFzcHdpNzZVU21oQ3YwQ2VUbUJ5MFQxVTVBOVF6cUU5SEExT1MtZW9sNnV5RjZQcFBHY0ZDeERYQ2stYU03Z3dCTklzQkVoVVNGaWdZczh0emJORjhNX3VMNDVpN3ZmOVhicUEydnZNTGdYRjNENFpJS2FjRWhvNW9TZmRMNHlz?oc=5",
+      "published": "2026-12-19T01:10:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Stewart Information Services Corporation Reports Director Resignation and Board Size Reduction - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd1VEM3pLeDkyV1FZZ3lFWXo2cHB0VTlubmtJWjduUk0wTDBMeW80Z3BWUnJDVENPM0ZYWFp4MjI0MEdyNFp5dFg5WjVpZG5JZDFMNWZJYXExV0IzOU8yMGZ2Q1k4WHA0Sk43VUN2SF9VQzcyNk9qTDFNSGQxMThaQ1BCdTZ6TktXNmZ6VTdtTG4weEVDQWM3a1U4LTUxdTZKZ2NWNmdmX1RQMHNMQWhBMS1BaDJyN28?oc=5",
+      "published": "2026-12-19T01:10:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "The Hackett Group, Inc. Implements Compensation Program Modifications and RSU Grants - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZFdXVnlmc3JCMHdqTEhNblhLQ1piR3B3QjZGM3BIZDBYeUpJaGoyTTdna3RXRFVwVlVFUEJZbE5kUzdVZVptMi1obGYzbDhvWDdDT2REZUVoeVlFUDhROXduWFVVXzJKYmo3UUdwdWEwUTVYcEx5ckRSV2hZdjVYUWgxU1k4RGpHcXBIZ1YyQkxrLUlMZTduVXlRWUhEMmtmNnFQY21yZVhmRlYxZFdn?oc=5",
+      "published": "2026-12-19T00:59:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Anthropic Joins the Nasdaq-100 on Dec. 21. Here's the Price I'd Pay. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ1lFUF9kQ2h2b1hQUHJQZTA3SWRjUklSbklCemo0aGQ3M0QwOW1TZWpaQkhsZ2JPNWJaWHY2Z2h0bkpsSFJkQnJReHprX0poUmprNExOcHM1TkFidHpQaDNOVkt2MWZ1UWV1VnR5dkcwU2E4TEN5LVJYZW92a1dqMjFIYmViZ3AzN0J6TQ?oc=5",
+      "published": "2026-12-19T00:52:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Grandstand Limited Receives Nasdaq Minimum Bid Price Notice with June 15, 2027 Compliance Deadline - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbDUwUDJCQWdlNFFfaXNBUDBDa2FBV2I1Z0FEUHlpQWNDaEZidUJjbUNOa2FVc3NrVkRYNnpUTkhlYzVTSmIzOUlkOVRoV2xnbTRwRmZqc1NCWFQxU2lDNHR6NnA5ak1BWlBZVE1uWVAtRzgwbEhMMkk4X1BpV3NEOXY1aDdaeEJJYzRuZS1jQTk4TWRha3MwNGZjal9QSkVNTDdjRGNNdWltRUVHZVNLdkRyZXJyZw?oc=5",
+      "published": "2026-12-19T00:48:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "President Lee to Bank of Korea Opposing Relocation: \"Public Institution Relocation Is Inevitable; Please Cooperate\" - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XR3p4VUVuaUZzZ1ZrdFltb0RNeDE0d1ZWZ2RDc2p3NGliS251SDgyTG9HWElFSTQ5R2IxX1U3ajNsTWJhRi1sVnRTN094cFJrLUZaUDg3MTk1SzhWdnJWVUF6OG0?oc=5",
+      "published": "2026-12-19T00:31:42Z",
+      "source": "아시아경제",
+      "importance": "一般财经",
+      "market": "KR"
+    },
+    {
+      "title": "PowerCompute (Nasdaq: PWCM) Announces 1-for-6 Reverse Stock Split Effective December 21, 2026 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM1E4ZUxkNkd2aUc2ZEg4dGhxaDFwRjhtc0dUdTUwZnF0dmJYaENBTGxfRWJma0dVRklLeFA3MWRLaWIxZV9JZ3kzWmw1YVpLTjZ3VmI5WVhxVWl4dmUwN181ME4wa1R2VTdRR1g1TGVLYUVZUzc3bU43TWNyUXUzR3pwYk0td05rNkxTTEYxVm02T2poZXl2R2hxMVNTaUxUb3FmRHVHcFpFb2lUNW1Udkw0R3BuMWlN?oc=5",
+      "published": "2026-12-19T00:29:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "published": "2026-12-19T00:26:16Z",
+      "source": "Reuters",
+      "importance": "一般财经",
+      "market": "US"
+    },
     {
       "title": "Qualigen Therapeutics, Inc. reports receipt of Nasdaq minimum bid price notice and files amended preferred stock terms - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVl3WnVJR2JFV1ZVU3dtQWFiMW44QXl3YlRQYVc2U2tlakFhNEp6WHJLNUJhNHhzNkNNOUxSRE02aTJyOVl2N05Ud0k0clF4bnpGWmdaYzdBZF9zeEM4MWZ4bi1oV3d4aGthMjgzT0JhcTFPM2R0MGZCUXplT1lyd1NwOElBVHdRcDlUcXIwSTl1YWZ0SXBWNTZGem1zU1d4TlBXN0lOVWVuWkpKUlAtZ3d5VUlhUQ?oc=5",
@@ -30,14 +654,6 @@
       "market": "US"
     },
     {
-      "title": "Alliant Energy Corporation Enters into Fifth Amendment to Master Credit Agreement - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEV1UUwtS1ktNm1PYUFicVNGVHU5ai1mSUhVSW5YbXNYNi1fa1ZzbExQVm5FTjh5R3dSTjZ4Qld1TlVwVGt0SG9VUUd2YkI3ZmlKX3lCZnR0NmN2VlRxX0VaRFBKYjJrRjZLUzhNeFU2UUl4NjRBeXd5WjNnLWhVLS1mb2VCZTI4MWZjZ0lJdXRVbFg3RW5Jb0dwVTl0M3cyeFVSS3lpM0g?oc=5",
-      "published": "2026-12-19T00:09:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
       "title": "Why Quantinuum Stock Popped on Friday - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55MUdwaGh4LS1HWHRNVko2bTdxZF81ZVdFa20yZ2dtdkphTGZ4Zm5vMzkwbWVWWHFTQ3NfSlVzekNHZ2oteVlPR19IbVQ2LUIwTUlXWThMS2Joc1lFSmR3eTFKVTh6RmIyem5VTjEwUzdtaDEz?oc=5",
       "published": "2026-12-19T00:01:00Z",
@@ -46,18 +662,18 @@
       "market": "US"
     },
     {
+      "title": "(Yonhap Interview) BOK deputy governor says relocation could undermine central bank credibility - K-VIBE",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGSkF2QWFkZ0t1d2ptTTdzaEZQd3NEeUVDY0tKOEdzaFFFSnlMazBDMWw3UDBiblBqbHBBcTMwZG5Ia1BUWmVWb0d4UUhyMkFMT3dCNlkyMHZIZnfSAVZBVV95cUxQa3p5Uk9mU0x0cGdocnRNT0VYUDl4QzNKcE5DdnNYTzdkSGctaE9CdjUzQlJrcmpfdkphSjlQdU10MUp5ejlmMUlBNWJuS2kxbkZUbXZ1dw?oc=5",
+      "published": "2026-12-19T00:00:04Z",
+      "source": "K-VIBE",
+      "importance": "重点关注",
+      "market": "KR"
+    },
+    {
       "title": "SentinelOne, Inc. Reports Director Resignation and Board Committee Appointments - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZG5aTGt4M181dm9WTHoxS3NNRUFvQmFXSWFab0Y4TldCREFTdDYwbGJ0ajlJcTJ6Qm5DWGtfVExHZFQ4cmlTUGV5c0FUQWVwcG14aC1NUTc0QXI0ZjZpUVAzR0hLQjFHRjNNajduRmVxMExzN3NhVlRQM2NCQ0dXbl9XZ29NaVVqM21JOFVPenppNjZDQmlkeWoyNHduNndZa1oyWWZLbndVZzJqRXc?oc=5",
       "published": "2026-12-18T23:48:00Z",
       "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "US stocks surge over 1% as S&P 500 closes above 7,300 - Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU3pwV05OU1dwaUQ0dldac3FxOEd2ejNURWhwd2dsSFlVcm5TMHVyY1E1TE50ZGFobmlOY1lPS2pTNFNGYjQ0WTRCa1M3elB4QlFoUVdmZmpNMl9Lcl91YXpOa09PenFQY2RtZGFGTmVtdFJkQ0ZoZUItNWdKZVVyci1vS0liSFVrbnNic25PN3MzZw?oc=5",
-      "published": "2026-12-18T23:42:21Z",
-      "source": "Anadolu Ajansı",
       "importance": "一般财经",
       "market": "US"
     },
@@ -86,33 +702,17 @@
       "market": "US"
     },
     {
+      "title": "Neuronetics, Inc. Announces Resignation of Board Member Avinash N. Amin, M.D. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQi1fbG1JUUhCTngzcnhrQ1FjZVl5ajMzLWxNcnpnTXh2bmF4ZzQ3ZWxrTHozTldOMmFtejlTU2haMjRwb1pXYmZaeGZCcWRFYlBUenF1cTJ1YlRGLXdMSEdLcE5xdWEzR292ZVJFclpoRUxKYUg4VjFyQzA5R3gwcy00WlN4VzZYTUxJTWpDTWxISmx6UXJCbWREOWdFUUpReGc?oc=5",
+      "published": "2026-12-18T23:28:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
       "title": "TETRA: 3 Key Takeaways for Long-Term Investors - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE54bUJ4N3ZwVG1zcUNMVTJhNWtScnU2MG03Y043OW12bGpDSjRkODlCSkZyUExPU3o5WEp6eW5qNWpwd1dfcWNiRmttX3VBRWlQYWVnZmFWanZodFBLQUF6aERJdDlUVzEydC1zcnNLTFBTSUtfcE9GNjd4aktYdw?oc=5",
       "published": "2026-12-18T23:20:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Stocks Finish Sharply Higher on AI Exuberance - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84d1dtUmJRcm50U3NMcjFWQ2ZsM0Ewdzk5SEp1MVg5V09EU2dmM2gtMTUzV2xMbHJqdXpObWNvYlBMeGFHNXNOcm4xTXlOS3hzX3cxallWc3paU0luQmlaTVpFNlBoaWo4WXV0OE9rYTJXdVNoeGVtVk5IeWhFRnc?oc=5",
-      "published": "2026-12-18T23:08:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "S&P 500 and Nasdaq Composite recorded strongest three-day gains since April 2025 - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWVHYTdrRkhnX1k3bk5ic3hiQ3pEMzdBTVl6enhfMGZxQWVQdzhpOU9ENzBZVDQzbTBiUnNQVXE0NUN3V0U0RUFZZXc2SmpnTHBtMjY4ZXVHVVF2Y0ZYal84cDBMZTRwd1QzaVpoaHY3Tmt2M2RxdzVVb21iUml3bHI1ZE9HeVpiZW13NVh4eEJnbXJOWmk0b1BVeU1SZFA1c1dNVjVFWTF5Zw?oc=5",
-      "published": "2026-12-18T23:04:38Z",
-      "source": "Beinsure",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Permianville Royalty Trust Announces Cash Distribution of $0.010900 per Unit - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc0thcVpaRmZ5SzFqTzJQUTExYjJvUGZQd3JxSkViMnAyMmc5SGRMMUJqTnRMMjNzYmx1ZUYyN0dILVRVaHRjMXNfbmUwdkhLMllSVGJfY1R5YTBXc2RPdHMxdFhudXNhbzctU0NIRFFYamdOcE93V0VEWk1tbmI4aVlNVzNiUGx6RTNVN0RaY2paU2hEekdOM2xlNUYybWJi?oc=5",
-      "published": "2026-12-18T22:59:00Z",
       "source": "Nasdaq",
       "importance": "一般财经",
       "market": "US"
@@ -134,12 +734,12 @@
       "market": "US"
     },
     {
-      "title": "Everspin Technologies, Inc. Enters Into Settlement Agreement With BIS - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcHlJRHFxNFNoUzRFdDg3WHExX1JEZko4bGdVZk9Rdll2NXVsbk5zWjQ4ZE83Y3pJcFNNbUVSbm5YaHdGTU9BaGJNd0FzSjRBamxHOVJJRU42UDRoclpjNDFNUkU2Z2hWQ3pPS1BEZC1QZUdKaUloaVlNOWw5REk1cWJfQk5IZXZVUlNZblM5UjkxR28?oc=5",
-      "published": "2026-12-18T22:39:00Z",
-      "source": "Nasdaq",
+      "title": "Alibaba Group Holding Limited (9988.HK) stock price, news, quote and history - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hLXc1ZUhhRGNUb0xjUU16NWhyU3ZvaUZlT1Q3UktjMDVZb3RxVWc4ek9SYzBiWmd3UkZiT0t3V1lnWWhBWi1OQ3lJRW5JRzlESVcwSG5n?oc=5",
+      "published": "2026-12-18T22:40:04Z",
+      "source": "Yahoo Finance Australia",
       "importance": "一般财经",
-      "market": "US"
+      "market": "HK"
     },
     {
       "title": "Mesa Royalty Trust Announces No Distribution for December 2026 - Nasdaq",
@@ -150,9 +750,25 @@
       "market": "US"
     },
     {
-      "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeHRDbWVmVF9BZW53dlpLak1yQzF6N2VqV0dPSmN0cWw1OWg2MGhGd0I3YlFvQmJ3ZHA1MHByUTdRbHJVTDRVSHJzNFdOeFYzV1NTdEVfeUNwQlRyVmxBSW5VRnZxWUd0UUVOOHNiNFA1Tk4wZUpnanpPQVg3dzNTZ3p3aG5jVHJMeEJmeGUwa0lJU3lrWkRlZ1ptLVVmVTBkb3BYc1h2dlk1M19UdW5TY0Z5TmV4MTg?oc=5",
-      "published": "2026-12-18T22:33:00Z",
+      "title": "Latch, Inc. Reports Departure of Robert Speyer from Board of Directors - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOFhBUXcxa0kxY1gyVGxQUGVDQTR2RE1IZjFhekpvRGtpWWhoRDlfNmN3UzhnNlVERUpPYWhBd3pMZWZUMXlpNDVtQnNKS0ZNZDlRdnUzZk0yOWdJWjkteVdrU0N5U2hRS2FrMWVxWlZGYU45djJYcXRmOXo5V3I5MHRKME5iV1VpRXliVTF6SmtMM2M?oc=5",
+      "published": "2026-12-18T22:39:00Z",
+      "source": "Nasdaq",
+      "importance": "一般财经",
+      "market": "US"
+    },
+    {
+      "title": "WISDOMTREE FOREIGN EXCHANGE LIMITED (CHGB) ETP Price and Quote - London Stock Exchange",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV081dlRiWndjaG5KM1Y5MmxDN0I3cHFhampxaXV0ZmpLdW5vMWxxUEZELXhtcXFOQmdKMm9kWldaejZvVC1QSHBVR2UyN0JkaXRiWTM4MUl3RllNUmJWV3ZDVVl1SWNIRTZNaEQzejRBRVVwV0stamZocE5wdUxlVktPa1p6RHZDMVZaM2xiQ2M0Zk5I?oc=5",
+      "published": "2026-12-18T22:36:43Z",
+      "source": "London Stock Exchange",
+      "importance": "一般财经",
+      "market": "UK"
+    },
+    {
+      "title": "TORM plc Announces Financial Calendar for 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EU0VLUXZQRlJCMmJyVEU5NU80a0JaSExFSVMwa1V0R2tpcy1HYlFhZmEwRzJDZHhUbnlGQWI3ZFlTNjhRZ09HNTA5cWFrd1dxNjAzUTJGM2ZpZGlpNUR5YlhNTl91Nm1Tdkk2MEtSelpFZmM2VkFZNnJzb0o0Xzg?oc=5",
+      "published": "2026-12-18T22:28:00Z",
       "source": "Nasdaq",
       "importance": "一般财经",
       "market": "US"
@@ -174,636 +790,20 @@
       "market": "US"
     },
     {
-      "title": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTHh0UHgyaTRHMmRPMjNxM1kydTNUUEJvaURUY3RPcXpLckZvdUo2b0hSYVVXT3l6MDN0QzdnWkhMamNPSjBTUHAwV1Y1UjJpWWpYTU9wM1RkNE01aVRfaFh1SmFkT3RMMTdRRWFoT09MOFlKYzJQTGY1WTJjbUFOalc4bVRJSk9QakVoblhod1Azc2ViZ3pFSnFUaFBKQ1R6ZjVnV0lOUHBjQnJxSXpWSVZOVlNpZWtBY3owWEVBLTFaTDltVFFLcEltb3RXMDZ0Q0dDY2R2VEVUYXpyajQ3aUhYYjFUYnV5ZTVXT2hwdw?oc=5",
-      "published": "2026-12-18T22:13:01Z",
-      "source": "The Motley Fool",
+      "title": "Vanguard Funds Public Limited Company - Vanguard FTSE 100 UCITS ETF (VUKEF) Seasonal returns chart - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1nWjhmOHcxaUNVdDJGNjRTZ3lDZmo4THhLdUZ3LXpuUW53R0JVXzR6RTdhQ1Z4TDlXcm5JRnJXV1VqdHZ4OHRSaFFyZXRIaGlVY2RiZnFxTHpMU0pGVzFlX2I4bw?oc=5",
+      "published": "2026-12-18T22:13:45Z",
+      "source": "Yahoo Finance UK",
       "importance": "一般财经",
-      "market": "US"
+      "market": "UK"
     },
     {
-      "title": "Claritev Corporation Appoints Dallas Scrip as Chief Operating Officer - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONFVZdXFLRF80bng4akxhWXBXSW1WY2dNT0trUTU3UWdMbDVXY1hhT1BlRHliTUxZclVhWlBzdzEzYjZRX3o2VU9pTS00Rjl2cFNaZzN6SUhwaVc4N1VqZzhRdll1aTM1eTlKTl9vaFJIX1FhX2VKSjlHM3BYbTdtQ2ktY2hpTXNuWlpFS2Rjc01hMGxFVldiYVpRQzVENTQ?oc=5",
-      "published": "2026-12-18T22:09:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Boise Cascade: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNM2xvWkFjTEgyQ2ZZZFU0R3RsM1gteXVEQW9Vd1VIaklBVmJtWFZGdFdXbF9vd1ZXSjJYcjlDYWIwenF1V2xJMGFKMGVTc3lXT010YVJhYy04NmdYZzd3Snl0ZWFwTUk4MFViYWZzS19uQ2NhRWZ1LWhmeEsxUFZFTnhlQzNSckU0?oc=5",
-      "published": "2026-12-18T22:05:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "3 Restaurant Stocks to Watch in 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VNTYxZThxR0hnRXpRRElORjdxbU5jLTltTVVoTGpHNWwzQXpKUkZBNnhHeU5XamY3enFCdk1EMGZBdkZYZnJEY3ZSLWdxa3FpMWltbE12UGV6VUs1dmc4eDhMRDhueVpSTVBpaExqVQ?oc=5",
-      "published": "2026-12-18T22:05:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Bragg Gaming Group Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkgzejVOM2plcWRJNXhXTExLMFpMSTAtV3B0VnczZDVnMTdSRi1oS3dxajIzd3NRUFlqWXFRZmhmU2IxdW95YkhYdTQ1d3F1SDVFVmF5TlJYSVd5SDktaVlGS1FPelRjZW1nV1N6dW9Ua2EtbzlPbE4ydXFudUFSWXRmY3M5LWFUaDM4MmUzcmFDb2FfSlFkeDZvVjlwMlZM?oc=5",
-      "published": "2026-12-18T22:00:00Z",
-      "source": "Yahoo Finance",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Price to book forward of CHINA HEALTHWISE HOLDINGS LTD – HKEX:2931 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOHNCZTdRYW1JTWxGc2VJN0laSzE0MjlpWXliUF9oamRYX0s1RDBrU25DRkNWZUsxRnE3RUpSVy1pWWVmanNIZTNSV0ltaDFqa0FpVXBZOVVhNG90azZXS3JQXzdGc0FsNVFlUVNGNGg1VjRaSklaVTcyVnFCX1c3cnpBWFI3bTk3bHM0eGU1LVAwM01EcHF5Vnl3?oc=5",
-      "published": "2026-12-18T21:59:09Z",
+      "title": "Price to sales forward of CHINA HEALTHWISE HOLDINGS LTD – HKEX:2931 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdXl2RTVtUkhITlVzbjV2SEZxdVM3SXY5aDFOcXRzUktTX0Z3TGh4dnppVy14VjQ5VFl5R19mU1A1dXFyUHNybERoai1iamRISk0zR1dyRFNFMGs3cm8wcjZESXUyalY1eWQtRVBRMmVZQjVQYkJnc1FaM0czSkhyQVJPRlVqWUVWM1FxZzlLSDNkcjBqNXNzYmZfbw?oc=5",
+      "published": "2026-12-18T22:07:54Z",
       "source": "TradingView",
       "importance": "一般财经",
       "market": "HK"
-    },
-    {
-      "title": "What To Expect From The New Stocks Joining The S&P 500 And Nasdaq-100 - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObGZ2dm5CakN0cHQwWUZjcjFMZTM3SnR1RURveFpyRTlqVXFlcWVWSTZoUmlvbmk1ODJka0ttNUQyVGVwU3dJcm41RWJNZXBpOEg2NVZZRG9NQWVZM2JkdU0zV1NyYWstV0c1TktiTnY0eUQwVkJLam9CRzBBSG1ia1hhRXg4MlEtYWMxdG1RQ0N0WV9WMXVRVG9XdnVmVWNNTjA3RGwtYw?oc=5",
-      "published": "2026-12-18T21:56:00Z",
-      "source": "Investor's Business Daily",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Hang Seng Index (HSI) Today: Live Chart & Performance - CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wVDhtSjFCa042RnFkaXZqelFkTm5NY3JqQlROaDhTaFNQaTRFM3JUX280UDBya0hubklQVFp3UHVYNlZHYnFB?oc=5",
-      "published": "2026-12-18T21:49:50Z",
-      "source": "CoinCodex",
-      "importance": "一般财经",
-      "market": "HK"
-    },
-    {
-      "title": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
-      "published": "2026-12-18T21:49:00Z",
-      "source": "WSJ",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "FTAC Emerald Acquisition Corp. Announces 1-for-25 Reverse Stock Split - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFNHcHVIaFI2N0JoTmVlRlRjRnVWNFhLQ0JhLU1nYS1YYWVLaUpuOTdLR28tbTE0QURrT3lZTUFLV3N0QWRDVW9UVTNCQ3dXSzVpRTdiR0xUSHpRdnJWWElTTXJtXzhCR2ZfSGxidXA4Vi1CMWhaSTZiVktzTmxpcjN5dGZHOENIVEFoa2JMTVV3dExVSUVkWXcyNWs?oc=5",
-      "published": "2026-12-18T21:48:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Chartstopper: December 18, 2026 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLcW9xN3pWYlhXczlNVDAwVlZYSHpiODVyaERSUVMtb3NVUGgtbEtvb1dnYnpzM3A4b1R2Nk1WRzVyZTg1SkxlSnBhYThYM1VsZDJWOHVvekRTa0xBMmFLemJKRjBHWVkyZzJBdjVn?oc=5",
-      "published": "2026-12-18T21:45:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-      "published": "2026-12-18T21:44:11Z",
-      "source": "Reuters",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "TransAlta: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbE5YQjc1T2RuMjRSUHB2U09BVk1zTmVldUNuZTV6N0pIQWU3UHFoeDN3Y3pOWGpHZXVtWUhSdDRjb0ZRd3hOclMtRUs3OG8wRlphWnZOUU9yUUozMGw0T2pPY3p1SlpkMW1LLUxYZmV0azd5UmtsS1VHRUtRV1NMa1pnRQ?oc=5",
-      "published": "2026-12-18T21:40:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Why IonQ Quantum Stock Popped Today - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12OVUybDNRS0FhR3VoMHY4RjJYRTdBWmt0aEJMTnVoVW04Q3FLNjU1b19FYzZzeWNsWl9keXJpdVczMFRKdzI3VEVtZWR0SWNaamU5MlVmSVdZeFZySHowbS1iZTNDM3FyRlZQbzVGZ1UxQmp3NGhNXw?oc=5",
-      "published": "2026-12-18T21:39:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "President Lee Says Bank of Korea Relocation Has 'No Exceptions,' Calls for Cooperation - 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fQndTVUNyX0VGV0ozd0M4U1ZwZWRuTlItbHcxRlp5a0hoUXRLYjYybGg4S242LTdRU0RHTFJLcHhMMEZESi1jdU1JODFnZ01pNXEycWp3?oc=5",
-      "published": "2026-12-18T21:37:27Z",
-      "source": "뉴스1",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "3 Uranium Stocks to Buy Before 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZUHVfcGs1WUJ6czNwZzZHdlZDaTV5bjVlcGd3UWFobkZKS2h0ZkRtaE56aTZEdUFFZjZ2bmhETTg0bXljUWxRYS1CbDlNMG83bUxHTUR3a2ZVS3prLUVaZWlqNkFNbEF0?oc=5",
-      "published": "2026-12-18T21:32:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "President Lee Says Bank of Korea's Independence Won't Exempt It From Move for Balanced Development - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PcUc1VC1rQXpPZGlycllkaEg5ZlBHa0ZUUC1rOEExQXVxWnU2V2ZXYnJJNXUyVXhaWkRrTklWREJ3eFg3bGI0MlRYeE4wcFdvV0E?oc=5",
-      "published": "2026-12-18T21:30:08Z",
-      "source": "매일경제",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "President Lee Tells Bank of Korea Opposing Relocation: \"It May Be Inconvenient, but Hope You Cooperate with National Policy\" - news.sbs.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZNU8tTVVaVGVUb0lqV3NfeG5rWDE4eUNiUDZuUFVPQ2hBbjZzSjgxUTZLX0Etd2FxcmFEZkQ4Y2l4VVBHM210My1LZWM1N3J4QXZSQ2Y5V1QzNlVwNmxpNmtyM3dicVMyX29pVGRB?oc=5",
-      "published": "2026-12-18T21:26:44Z",
-      "source": "news.sbs.co.kr",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "Franklin Dynamic Municipal Bond Getting Very Oversold - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUDl5bkNVU0h2VkdpeDE4QWdPVGxINUl6NkJNYmpkTVZZbnlLOU15SjhNSWZkSERXNDlkRkZXYnJqX0dJQ1NlZ1JEWk9LUUlkUnotbEVKa01pN3NxZ1M2ZndVSHRPVXpzV0xmT2VRQXJCeV9yVHRZTnpYdTNaSFJCOEMxcjhnZ0tYamJNOW1B?oc=5",
-      "published": "2026-12-18T21:25:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "RCM Technologies, Inc. Reports Voting Results from its 2026 Annual Meeting - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVNNNHdnRm0tQkFLbDFhaDN1SzhPTi1iYi1DVjBxbnluSjIySUNOU0tlOGxwZEdlakplYmhkSHZtWWtOeXp2allOSEd3M29VU0I2ZUZfOVF2U3RKMmVyNWdPTUg4Qjdmc0JSeEF2d0tXeEVxaF9ETHN4cGJEenQ0d1NEYko2MXFmMmZxZGdySUhWQkdjR2FhSGszZFpOTWJf?oc=5",
-      "published": "2026-12-18T21:20:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Lee says Bank of Korea relocation is inevitable, pledges policy independence - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ibS1lQ1lOQmRTQUhoUjQzM3dUX1lCRmNNSlF5WXNmV20tVmpZbmFZYTZhaEVtMFJOQ2lxdzFDell0V2F6Tm5TcWNHWkRVY3ktTFNsSjJwcDJpQlc1UzJfRm9KSnJZc0FfeEJyaUVSVHlqLUxfaXZrU0dVazRxYkHSAZMBQVVfeXFMTnFhMGNqdjV4WEY1TEpQcmFKX0EyaDdxNXVGUzNIQmN3Z0x5enJYU29xOHdEcDBSVXdNWklzTkxDMlcwSExUOXNBXzJvX0tsU2xwbnZ1amJUa003QU9MeGFhMmRNSDBXMkpWN2xCQzFKY2l3azNTdDNWUG5tUDQwb3dWQjJfTkdMREhLVGNLNUdoQ0g0?oc=5",
-      "published": "2026-12-18T21:19:00Z",
-      "source": "Chosunbiz",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "Atlas Energy: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLTcyNXEteTJjb0gwbzA4ZlNSV2lkUUFTYXl6clB5LXRNSHl0cmRZQ0JjM1pMY1loRWJIdERvSjE1dWR0N2lySllCVDRpVHFMOVV0YTAycFFoTXdWWE9kWm8talZzWmpIWlZrQ3JEcTJPRTlSOW9UX0EzU3RRVzNyTjZrS3IzVkk?oc=5",
-      "published": "2026-12-18T21:15:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Tokyo Lifestyle Returns To Profit In H1 As Revenue Surges 62.6% - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOTdYTW1fSGdWRU9HbjFXcVJlSGN5Z2xtaFlZZDVzUFkwSWp4OXN3T3ZBWER3NEdERkk3aW1ZZm1HaWJYOWxQWFB0cXBxRFIzcEZEcjVMNUhVeXRqT2doUHgtRGJ6WFlHaExNM2pKWEpsN2FXdG1wM2huQTBQOWdGLVpYanVVU2dndEtuOA?oc=5",
-      "published": "2026-12-18T21:08:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "[This Week in the Stock Market?] South Korean Stocks Rebound, but Foreign Investors Sell 11 Trillion Won - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45TWkzMGNEQXhWRkpuRG43eVR4TUJmMXpHV0hDYjBCZG1xRUYxYWJ5R1VMdktnX2hhanFWV21YdnVLWE9sQlFzNVotRlBGbmNhbkhnckVkSU8?oc=5",
-      "published": "2026-12-18T21:00:00Z",
-      "source": "파이낸셜뉴스",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "E-mini S&P 500 Quality Index Futures Settlements - CME Group",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY082UTlfOUFOZnduT3ZXdnMyWmlGLVFyMEstLUtpYnhjM1dRWlo3TEduU0lNNGQwektSNlFCS1g3OFg2SWpydDVKaTdNUFF6dHJ2b012RW5TX2czQ3BGVEJOcmlfc1luNnVlTE5WYTZMZVdqUE4zX3J2ZGd0NlZXcUNDV2FmaWk1dmRTbTJJRC0?oc=5",
-      "published": "2026-12-18T20:50:41Z",
-      "source": "CME Group",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Why Vita Coco Stock Rallied Today - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VX3RYeGRLaHpiak1RM2FKeTN1OEQ0WWgzUmk1YTJBc1I1eGkwc1Z2aC1BeTJxRVNiRlh1UmVTOHZMaFNYOUpubDhtWlB1MGM2Ul94ZzY0VkFCRUdqMkJ2N045QmRtSTRfM29oM0JlLW9Ebmc?oc=5",
-      "published": "2026-12-18T20:41:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "President Lee Jae Myung Urges Bank of Korea to Cooperate on Relocation - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd25Hc2pNT3FQWldMVkwzNzRHaU5URUUzaEtLQk1CNmM5YkhodHdZd3NJajFjOWZIUlkzQ1VteUd5UjFKTXcyTjdJSW1fQ1QzX0I0bUltVzdPM3ZOYXdzNnZoa0ltTm1NT04zSnRmQW9zQl9vTFJoaHBMSjNjQ0lsMnZiV24zVEw0?oc=5",
-      "published": "2026-12-18T20:34:07Z",
-      "source": "조선일보",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "Graphic Packaging: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVlVpOEZHQkk0amMzcUEwWmYxNDhKYVRfaVY0cVVuTW80bmlhOTJycVNDek5RZnFOYlpoeEFfMFV3d2o5c3BILWJWMTJQeThVeTVwUVFDOTg4QlNLY1dYdHdUQXh1bURlUF9pYk9Ic2dKVTgzX3kyb3RpdlpPcXJRTHcydGVUbGRveDdhNEFB?oc=5",
-      "published": "2026-12-18T20:25:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Treasuries Close Roughly Flat After Initially Extending Recent Slump - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTExiRVM3M0NmQ2JVSDExekg4Ymw3a0ZkMENpSEhDX1VNdldSM3hmdjN4MXRZWU5QNEtZOVUzemstNWNTUXlpMmI5Q1dhN3YxbkE3dzFDX3NSNDdxSWRBa1JWN0FmaS1SR3E5dk1EVjQ3YllhSE5UXzlLSjlZQnBlYWZwMVY2NUZfay1hazNESjkybVFsTFU4a0RWX3NLeGpReWc?oc=5",
-      "published": "2026-12-18T20:20:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Top Research Reports for TSMC, Berkshire Hathaway & AstraZeneca - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFRSNTNKaDRLUmxOMFpmdm01TW9XMnRWWjJ0X2l0R3ZfOUQ0NnlZR2ZQeWxZSE9zbmhaSndVeTdqWHRJUXd5SExkdkZ1Ty05emRZRXFvblFFM2lfZV9uRXMxcjljTnJkcmI3d1lwbTdReUs2VXN1V0lhLTFtVjY4eFlVbGJfM3dhSlU5bWtBY2pjdw?oc=5",
-      "published": "2026-12-18T20:15:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Wheat Turning Higher on Friday’s Midday - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VSkFJdDRnbkQ4T2RIMVVVajA4NGtTWkg1TDZHV25JR0FlMmtPOFFyZDNRV0xHSGwyeTN1QXEyTlFDWHFKXzBnOW8zWGVWcFozTGk1ektLX2FZdy1BV3luZy1SUnVOc1VMRVV6djZGdjZ5TEZ3NUE?oc=5",
-      "published": "2026-12-18T20:14:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Better Entertainment Stock for 2027: Comcast vs. Walt Disney - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSV9iZmh1NjNVcDh2SFN1ajlTaE9MbnhiUUU0QWtnS0F2R0MxTnMtRnNmVG1RaE1uMGV5NTB4MFlsYnhqbGF3dGxuZEdzSWZpM29aQTZkTlo0OWVxSTZaT1gycEF4MnRocjFQNFk4eWRJY2pSTnZVVHA2YWVXVnZBX05NOU1EVlNYLUF4RDEwMA?oc=5",
-      "published": "2026-12-18T20:12:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "CHINA HEALTHWISE HOLDINGS LTD Revenue Breakdown – HKEX:2931 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iZmRXbzJlRWgtVVVlWk1LWUIxa0Q4dFlxWmFsMDAyYXpZQk1NbjUwQnVmN1R2Z0ZiaGlmcTg2ZldsX2NqeFRxd2pWZVYxVU1EM2NCTDZxbGNVQ1NGdHdHMlk0VFU5NDF5WWlUOTczclBvVl9l?oc=5",
-      "published": "2026-12-18T20:09:42Z",
-      "source": "TradingView",
-      "importance": "一般财经",
-      "market": "HK"
-    },
-    {
-      "title": "Silicon Laboratories Inc. Reports Compensation Modifications Regarding Merger - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcVM4VjVScFdMLVhiQkVQQ2l5RUFPOV9xOEY4eVlkSEdjdl9TWno2V20xVy1KWFNuN2M2akVoYUlBTVZ3Vzh4eHJCZmJmaTRCbjMzOFJiYlkxUkh3RFUyOUxmbk5WbWZZbDkwTjIwanJkMnhWV21KXzZSY1FnUmk4TmlydmFPTFlpMGlfU0JQRGQxX1dEMFp4bGJZeTh4SkRqdnRNRl9Nb1ZPZDZX?oc=5",
-      "published": "2026-12-18T20:08:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Hogs Fading Lower on Friday - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oU1ZDeHZqQWJJNVgwdk42U3BxUTVRRUVXSEVCVlhxWl9ZNVNXZDNKcEpHTktxdXItUGRoV3UxeTdzOUpRRS1vRU1kZTluS3U0b1dHejliMS16enlKc24wZ2RGVTBSa2g5aGc?oc=5",
-      "published": "2026-12-18T20:05:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "3 Things Investors Need to Know About Scholastic's Earnings - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWEhUcWM5MEVKTlFEV21MclMwcHhod1dWa1FVcDdocUFSbDZGbktLNWZzUTV6TEwtUnlRcDRQS0JkSVVkdjFkeWt3NDl5RkRlZkdkcTRTV2xqU0FNS3BFMzg3RjZvSTZ4QlhHTEwzd1V5VVpUUE9iLTYwLXJ3NFRkcXk5Qy1tMzJfdm9fZTl3SlI?oc=5",
-      "published": "2026-12-18T20:04:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Lee Urges Cooperation on Bank of Korea Relocation Plan - Seoul Economic Daily",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcTFlY2YtM1g3c05jOVlxVWhvay1FZWZTLUM3MnhUdnQ4WjJJSmJzWXEyTlQ3OThpSEtNRUZHNk9rZzhrTW5UYzJhQktwSm12YU5nWXB0R3l4ODJza0MzbldkUGNnRDJXS29Zd1YzWlM4d0hrWFNkYTVZR1ViTEVpSVJNUkpfbjNvVDFwbEV3TUY5UDRSZTRLR1JNOHNqTGM?oc=5",
-      "published": "2026-12-18T20:03:12Z",
-      "source": "Seoul Economic Daily",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "3 Things Investors Should Know About Good Times' Earnings - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPanZMOG1FZ3ZpUWExMzVoTFdfRlhsSzYxVTFSUWE3emtuNVFUckNQTmNiLTZTWVhoYWJSMWMyQzNVLVNoOFFJRmtMbjhINUtqYllfVW1rbm01V2RmVFpSWXZiSTUyWlN6VHlSQlZqODdzVFZNSG5EdGQ4S3dKZmxFS2lDMS1XZ24tTEU2ZEFPYUxiWndBSGpncnhrWG81VXBWWk84dmFmTTFsTm9N?oc=5",
-      "published": "2026-12-18T20:02:44Z",
-      "source": "The Motley Fool",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Bank of Korea Staff Threaten Strike Over Move - Briefs Finance",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaUllaVZWTmstM0h4ZVQwTE0tUzhJRFBhLTFEcHNJdzY0UGRyLTlsWGtHNFBkZ19LZWVvbWV1ZFpnWHE1Q3EydHF1M3daMUpPbGhLRExsTUVla19HSnpMZTZVSmk2dS1KX2RkVFctNmwyNnFRZWZ1ZXV0SDE4WFNfeHhNV0Z6RnFHbktEaFlJRXlfZw?oc=5",
-      "published": "2026-12-18T19:54:00Z",
-      "source": "Briefs Finance",
-      "importance": "一般财经",
-      "market": "KR"
-    },
-    {
-      "title": "FuelCell Earnings: 3 Things Investors Should Know - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdEV6WnduM0xERkZQNENJZ2RvMjh1WWV4NWJacFMtbTBQWTFvN2p2VTNwbW10MzhVNFVnOWpHMi00VF9HR2xwaDV1Z2xQQm5iNmdBSzNGakxubGRGTGlUNUhKN0UwdWF1aVNhdi1xR0drMjRjNGMzUmU4cFh5TS1OMHhhU2xYQU0?oc=5",
-      "published": "2026-12-18T19:52:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLWF3YXlja2lJSUFSTHlMU09MdGQ3ektWMkdveXVrWjNfRkNKV1V2N1llQzlrSEVWUEFNbWh0WnYteWJQQ1RDTWhKUnlNLVR5YzB2d0FFZ3pwYTJhNTI1ZVBIR0NpZ1Q0Rk82OVhPa0JBM2ozaDAtOW5teHppa3U1d2diM3RBeERmSElfZVk0YTMxY1lrVXdneGhZNXJ0a09ENE1hWGtnV2pjNFZmak91YWRSQnZpenFITVNJ?oc=5",
-      "published": "2026-12-18T19:35:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "India vs China Stock Returns: Dubious Data, Dubious Pride - Moneylife",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSkZCNVBhNDMzSkt5RUgyZ0loUVNLYXd6Z1g5aXlfTlhLLTZBSHBFY3ZZWVpSRG5wcVpDTGZLRHpMeE9LWEppLUl0WG4ycElfVGlkNUFNbGFRUkpBZk5hVFZBamZMTnVmRWRISVRveDY1WUFTZFR1blM5SXBiMzlvbEo3V0lxV0YzazhPd1RBcy1RTXRQbjBTQlV2ZUVLSEFn?oc=5",
-      "published": "2026-12-18T19:32:01Z",
-      "source": "Moneylife",
-      "importance": "一般财经",
-      "market": "CN"
-    },
-    {
-      "title": "Carnival Q4 Earnings Call Highlights - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YXy1DS0o3MnJvb2h5eFFJNVpyYkwwUWJRYzFCSUU1dEZid2tUQlh4RjJhM3k4bU5LUFpBWGo4cW1ObjRkb1hEaTI1S0d4VEVGNk14aDRzN3YxT1pCaUZhLXRVYmFVOVNBSzFwekVMM0lUTVlvcjdn?oc=5",
-      "published": "2026-12-18T19:12:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Micron reports record earnings, big profit, stock buyback — and its stock drops - BoiseDev",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTVKTjdKekVfLWdJU2hycEstVGVkR09xQnBBUVhFUmNuM29lMXRadE13M1BtamJPRmkzNFdhbUc5UVFtVjEyWktfcHpuSDZNQjBvVUV6MGJNS09WZ3U0LVRMWER3anlkeWRUWVd6Y3I2VHFUck9rX2pDWnREMHh2elBTQkZRS2poVlFTUUR0VnlXdUhyY3FBVDV2MUdlMjVmbFVnXzhMMTB0VGd4bEhJdHNXQQ?oc=5",
-      "published": "2026-12-18T19:06:33Z",
-      "source": "BoiseDev",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Why Nike Stock Is Sinking Today - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5qT2Z3R0ZmeHItNnlRZUJzWmUtVHJka1l4X05iOEhMMWpaUHBNS1Z2Z0VHcy1EMWlhY0traEZhX2tidEJDWFZKdWZsM0VYVWxmZWdiLVJLVkpkdC1lOXBQaWdLckg0TTMySUYyTQ?oc=5",
-      "published": "2026-12-18T19:04:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Anthropic vs. Palantir: Which AI Software Stock Is the Better Buy? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV0phVWQwNVY4ZHFLOFZDSDgzeEI1UkZJZVY2V1NwblZod05Za2Foekp1aVlVVG1QaXBFTVFHX3V2UjkyanFIQnFBVkllSlFETUloOHZ1MWJ1WWdLS2F1Ykl1T3h4X3d4bWxhSTVvMHp0MU5sc1N6amdCTGRHb045N3czMWluNWg4ZW5PUmVRb3JVUQ?oc=5",
-      "published": "2026-12-18T18:56:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "The 1 Big Reason Bloom Energy Will Skyrocket Again in 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVAzUGh6Q3liTDFoS0hwd2wwSlVRQkZtME5jY2Y0Ym9TLTJ3a3V0dFhsZWhSTXdoMVp5VlZHYXdFVFpEVHVscmtpR2NnbmtDT1hFNTlpRW5xVm04amRoSkl1M0FzVGhEdjV6V1lvaUlLdHR4R0ZGYzZyVExGaG1uVzBvc2E1eWJRUjA4?oc=5",
-      "published": "2026-12-18T18:56:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Why SanDisk Keeps Falling - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yTGlMZWx2TUc1a0ZmUm9TMGRNZVdIa3ZVNEhFaHpFN1VKWVBMd09UV3NiOVZ6QXM1ai03aUJyNHlFY2tlS2p3MGNCbFllSDA2UUgzT0tja0hpOWlldkxEemRCWThOTjl3?oc=5",
-      "published": "2026-12-18T18:44:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "3 Things Investors Should Know About Nike's Earnings - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNWZxYS1zaGJZUVctY2FwUzJnY0YzakM5LTZaazZyZXlnQUZsU2xfcGZRejJWbHlISzhwbGw2RkRSdmxVc1JtZGx3ckZIN0lKendrOW5WYkViQ2tWUm9WTGRwMU9rMUoyQnRzSXU0TXBDT2FlaVVVTW1QSFBhdmdOYjJYaklWbGRYTjRV?oc=5",
-      "published": "2026-12-18T18:41:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Metallus: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTNFalBSSGZSb1IxUXBzOVJwb09MYmJQczltNzlPbnBuVkFwT2l3b3FYMWFLbEdDN2ZtNDhJNlhGU2ZCTVpVMGEySVlKODBwQlZpaEhTR1NHb0ZtR3Z6WHNObm5VRUJWZWhsZlU4cmRNTkVQbnpNY1dkSWlLbTZyakJn?oc=5",
-      "published": "2026-12-18T18:40:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "S&P 500 CY 2027 Earnings Preview: Analysts Expect Earnings Growth of 16.4% - FactSet Insight",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVhwQmo3T3owaS1vcGZ1RHVOY0d0Q2pvZDNqMXg5RGt1RnUxRnctUWdjY3AtXzdEakpqb3p1VF9mVXVxX1RUUlRZWDh4eVEyOV9UVGFjdkZsUEJSNG5KWXRQUWtjc2Z6Q0NKNmFqQXJRcDdTdUhzX29NNldkSEJ6YnNHU2d3ZmtWVk1CLTRnRWpRQmo3VVlRMm5xMldoc1py0gGwAUFVX3lxTFBZbVpOZEU4Q2RXXzZXR0gzeGozUGJWRVZSbDR1VUVmV2FoU1MzTlhuYmlxaG1TRUowMkZxZVpnRFAyMHBaSk54RG5jNk1HeC1GZ25oaVl0dFJUTGx3RnF1QXVLNUl6NWVyc1V1Uk9ScmRQQV9VaTRfYjVnQnd4YkE2ZEFjdTJzakJ0MG5JM1U0ckk2MURjWVotMC01bHNDOHQzeEhKT2M0QzlHUHh4MUd0?oc=5",
-      "published": "2026-12-18T18:37:36Z",
-      "source": "FactSet Insight",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "FTSE 100 joins global stocks in end of week rally - London Evening Standard",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmkxeXBhQWpuYUJXb055TDVuOHg2NmVuYWVYNDdTUzZwckJvcExiajAzVUotQXJiOWNWdjk0N0RKQk94SDlMVjBseTZieE03TjVQYTBiWkREeEc5YUxsa1J6TGVQVm1ZbEg4b0ZVUHNXazJHSmxaZWZuZk9DVWNTcHRQQzZSZ2ZoU3hJUU5jTnRrYVlvZUE3b0ZKUTZjX0dZZ3R1Q0NkTHJmOEFyUkE?oc=5",
-      "published": "2026-12-18T18:33:05Z",
-      "source": "London Evening Standard",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "3 AI Stocks Leading the Market Rebound (META, APP, ANET) - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3JBU2cxemJvQmNneS1kY0czdUNReUlNdzc0ejNoQUxuX2lvbkc2VHdobVhjV1hvWDFoMzkxZmJPUFpzRTJwMTBkdWxoNFpSbWt6WGcwOGFpWnB5NGI5N1ZEUkVmcXlCZzU4cVRIeXFhMC1Wd0gtSC1OTVo0ZHhkMC1mRWJZb2c?oc=5",
-      "published": "2026-12-18T18:33:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Micron Is Plummeting After Earnings. Is the Stock a Buy Right Now? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObUVGLW5YclZNd1lCdjdhazRqMlB5bXk0aG1nWGxZTkFqM1Y1OEc3VXMybVhvTl9kTVJpUVNGS2hQTFdWTW51d2Z3bmlHeG85dEhlRUZSbWdDT0VvZVFNWV9MRGhUMmRhY1BkUTBFaE5FS0hkVDR1Uy1Qb2NmUzNtcm1KQ25nV01NYlZDVQ?oc=5",
-      "published": "2026-12-18T18:30:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Capital Southwest: 3 Key Takeaways for Long-Term Investors - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbUtIS0lpdTJHVWVMdjRrYm4wU2h1QWtQdDFyV1h0cnZNc0xjV05ad05kZU9hVWZmZ19ETUJ6RmtaRjJrUXpyNmV5aFRlU0dZYWRmLTR3U3dLOXFseU5sazZ6SjZCU25zd1pYbmdYQlg4YjJJbG9xVUEyN20yOGk0QzZCb1NVU2t4amtfdlh3?oc=5",
-      "published": "2026-12-18T18:15:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Bank of England's Next Rate Hike Pushed Back to February; Goldman Sachs and Citigroup Also Revise Forecasts - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11aFRTOGdnSG1OS0NpNkt1SkRleDlJZ09NNzdKcmNHXzBFVE8xcURUMTZ5bUwtaG9vbnNzR3VaQUd4RG1qZmxFUjRvLU9pQWktbVhod0szV3h3RkEyOTFKREZhaFlvZUp5WjY3b2F0Wkc5dTR2X1E?oc=5",
-      "published": "2026-12-18T18:15:00Z",
-      "source": "BigGo Finance",
-      "importance": "重点关注",
-      "market": "UK"
-    },
-    {
-      "title": "REG - FTSE Russell CAB Payments Hldgs - CAB Payments Holdings - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWU5YMVJlRWlMdU5YRW5uVDVhNVAyWmVOTjNrVHRDQ014OC1OTHJoTnYyVjZQVVNQbXNlYzJtVlNzZFdud2dEV1NHZnZOUnZRNmRaY1I5amRaMmpXTmpGdE1kbWFTdVFLb2NNLW9KTXdnSlVqcmFaV1V3UmdWS0NJZ2ktVnlDUDZCSUs0bTVFeDlDcjRuMTZucnhYVzhYOER5cFVjaWtmWEZKYWZoVm9QTGVKQ1VLS21Wc1VxVUczcDBWbmp2cG1JMVBZYVQyQQ?oc=5",
-      "published": "2026-12-18T18:00:00Z",
-      "source": "TradingView",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "FTSE 100 Rose As UK Shoppers Kept Spending - Finimize",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51NzVGYnlwWnp4Ump0ZUFxSGZReFlJeThIVXZoNmZNeTFPeG9BTnlsaDZ6MXF2X2wwMzVRY3ZhZzFEMkZGbzRKMVdGMjBJamlIdmFpa2pkejRRR0lGYjE0T1NqT3IycmdLbHljNTNvNk4wSV9BbG1qU1pYTQ?oc=5",
-      "published": "2026-12-18T17:59:36Z",
-      "source": "Finimize",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "FTSE 100 Rallies 0.8% as UK Retail Sales Defy Forecasts and BOE Holds Rates - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XV2JDaVQxR2R3a1NSakVyQlRvUl9zTlNnMDNZcTlvRFNpdzFsRUVwWkxQa0xuOGtiZ2dvLVBBU0FRWHRQUGdEWm1XZldBYmxNTlo1QTdJX19fdW45MVJtRXJEX0JDa05WbTN2M0l3QTkxcVF2YXc?oc=5",
-      "published": "2026-12-18T17:35:00Z",
-      "source": "BigGo Finance",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "FTSE 100 gains as banks, energy shares lead advance - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUVzN1MtM0JRLU0yUG8zQWlaYWVuUlF1WTRUMjBCNlQ1SlU3bTF6bnlrV1U5b29tNVBKOUJvSmJpdzliZV9GT3VKRWUtQnBVUjBkMUhQT2hHV1hsbmFkWG5YRlpiR0pYYWNzWlZCa19weUdBQU5HN2pRQ2lrXzUycHl5Z0FhcHZZdWxmMUdOY0Yzc0RxUkdZ?oc=5",
-      "published": "2026-12-18T17:29:56Z",
-      "source": "Reuters",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "FTSE 100 gains as banks, energy shares lead advance - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORC1KWW8tYTRIRUVGdjdBTzBNRzF1RnU5NlhfNDZFcDVNVmpEYm9xd3NtaFlTSktkOW02VFpuZ2RqTFk4V2h2MmpwMFpadEQweUp2Z2lBeWpkRW9CZlhvc0NVaWRHbkN0Wnk0Ny1JaEt3S2w1bFg4UjJ3bUZYRVYya2hteThKd3JRa0NvWHdXXzVwVm1GM2I2WFBtT29MQmVzVUd0ZmhyNFFidGZhM1ZRQ1pycDFqbWZNLWxsTg?oc=5",
-      "published": "2026-12-18T17:28:34Z",
-      "source": "TradingView",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdTNrdjM0ZnhBV01hY01Vb0FKYXRUbVo1WlAwcHNXYmg2VTNnM3c0LS1wSlFvUEhVNk05Q1dHV1VaSnVJbVZXUzNqYUhMSkl4eGdWRlN1RU1vSXFvZTR3UlhFcXpyYTVaeFUya0U5YUN3NW1wM1UzQ0p5bkZjTFRtRTZkem85ZXhNdnJQY3RRVVBNZjNnaV9INmJ3NVBYd2tO?oc=5",
-      "published": "2026-12-18T17:20:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Why Micron Stock’s Post-Earnings Tumble Is a Good Sign for AI - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMlRTbTBPaUZramZKZjRJS2ZBVlFWS3A4QVU0OWdkWEZndU5vT0o4N25RcWdDblR4bk1KTTZUWDNWOFNlUFVpNm5CbnhaZEtPZWFCS2kxalpwWFdmSTVLWHJUX2d2bGVUT1ctRUZWdW8tSnR0MHE2MUNPWGZXWFJ5S21xQUxjU28?oc=5",
-      "published": "2026-12-18T17:16:00Z",
-      "source": "Barron's",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "U.S. Dollar Gets No Lift from a Bank of England Surprise - Forex.com",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3l6eTNhWmxzWFhtbkJLRm15WU1WNzBpZzBQRVQ3NWhtbHo2a1lCRnRJTTU3SlFMcGhtakRmX3dxcFEzR09iWFJCZ3JnRlBCTWlpNmhqcFVaSF9KaWp3S0ZZbFM4QXRjWGRodHAzMUJ2SmtoTEc5M2c4OFl1aDI1OVJocGstc2o5TXJxNTIxd3dVd1lGT3BQMDB4OVhqNzR0?oc=5",
-      "published": "2026-12-18T17:06:32Z",
-      "source": "Forex.com",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "REG - City Natural Res PLC - Sale of Shares from Treasury - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMjE1U25ITHFmbWpISHdVNzV3TkhhdE5vNkVDeUFQWEs0RlZnN0R1SW15LWI2bjZfMmRMYkhpbnpTNXFRMkxKYVNWREVQWTRpdVNyaUJVT3E4dl9TbThHeVl4Qnd0OXdmZUdYZElXTVdLTEV5MWN4d0JWOGJQRlNUUmI4TTZMSGgwa29WczQ1N3g0Rno3TGpZcG5MRjlaN25SMHBnd08zTm1oenFBU0tBeFhzOU5qcmo2N1RCU1lDVVBRR0NDbVp4Ng?oc=5",
-      "published": "2026-12-18T17:00:41Z",
-      "source": "TradingView",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "Is BBAI Worth Buying as Software Growth Meets a Demanding Valuation? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbjk1eFFZVWQyaDd2OUEtLTNYTG5aSVpGNHltRjY4dE55aUtVM3dLakZpaWtQNGpjdmdWRE9Db1pMdTNpelltZVVPejZfUUdPbnhqZl9nMDlqdTludmZRVEV2V1BuWS1ZY0d6RGs4YktHYUlWaUVxUTIwRXh2bkcxUktFS2VoZjVrWmR1MWFxUU1GaXhjNkE?oc=5",
-      "published": "2026-12-18T16:49:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "NIKE Q2 Earnings Beat Estimates, Sales Decline 11%, China Weighs - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQUFxVl81TUlpLUM3UDdFbGVBS1FWa1JWYk5ZU2FaSjZUdnNRWkhKOEhRbEoycmRFVkxJVUtfY2xmaFlDaXJScHY0UWkycWthSnFJSjZjQXNKYmt5UFRkZ1FzWTNiTkNOY0ptWUw4WU9CMVpMdV9yRkd4UVhabmR4TGhZb0dqMHpGM1pybS1fQXFMNWIyLXNTNg?oc=5",
-      "published": "2026-12-18T16:47:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "U.S. Stocks Mixed as Major Indexes Slide for the Week - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLVlld21lQ2g1NjNrRXgwRDY2dGFfazVDQ1huVll4S2VPY3hTUzFlN0VqWkwxcm1MSm5LTEtiRTBHdXFJYTFvTzdyMWRYNUItMFVXSUNjTHNCQmJYcVNOTmFQenZ3eGpTV013SDJwQ0VESExTd3NoN2wyX1Uyc0xiSG1Ba0NvdlRwRWxyOVJOV2NmWE1lck1nYW9hazU?oc=5",
-      "published": "2026-12-18T16:39:34Z",
-      "source": "WSJ",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHA2YkRpVTk0SmVJeThHdWhOcXZkWnJUSXBCMGdzQURZMGE4TWpES2xKSjUwaGcxUERMMEJ6QVl4SWNWMnVWc1daTVJrVzUyN0c0UVEydEY5MFlJcGtuRVA4M0ZRTUI3bDYxNEVrRFl3b1I0UjdVdms2S2VGbF9RWG5teWM?oc=5",
-      "published": "2026-12-18T16:34:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Will Deere's Technology Investments Strengthen Its Growth Prospects? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMnQ3alpMU09jMUx4T2l4Y0VtUVVoQWpScENLUVVRLTZidDBGQUhKNmhHSEV3ZUptaG1Cc0ZwTGNhTWVvaVlLYlRtdnZVZ3MxaG5DNEhDclVnbEswREtnNWU0ejNPMF9ZT1RScmNDRGgwZTMzRWJQXzdoZjJIdFp3Wm83cndZS1JzTUgwSk5uNGFITlRJUVZGcnVuSU1uM2c?oc=5",
-      "published": "2026-12-18T16:28:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "PAYX Gears Up to Report Q2 Earnings: Here's What Investors Should Know - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ193Z251LVRaa0FLZWR0MVN5cTVhMS1tUVdzS3RiU2FDbUlSY2FVVGFRQzBaZThseDZITG9acFFHUW0zRmlGVmJxVlRBNDJVMXkzZWJIRnJMNUVYaVZ2MGE0dWNJZUI1WFp1eG9XYVRkNFVhWUhsM3J5VXJSZ2xhMkoxQ0JucjQ0SDktOHRlSVJ3aFloeXFDRFhn?oc=5",
-      "published": "2026-12-18T16:26:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally - Barron's",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4xbE1fVmpWakZ4TkczcjkzbFZoalRUazk1SE5reDlPTUk4UE13YkpUZE0yZmFNM2hQVDM4SmNaeEZJcTkwSjN0MVYzaTc2X2ZJUmxDU1pialkxU1hpSnN0Y09sN2hxWGZyelQ0M0g1cGNTSzFZNF9wZ1p2RQ?oc=5",
-      "published": "2026-12-18T16:26:00Z",
-      "source": "Barron's",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "GLANBIA PLC (GL9i) Turquoise Price and Quote - London Stock Exchange",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mWGNtX3BOc0xZY2FQNDhPSFhPZEZXNEhRWmFMMVlJd3B2UmY3ZEJzREJQMFpsZ1FZaUJrVHY5VEhFdHZpaXpkM1R0QXptQzRFZkx4TkhVaW1IWnlKbldTalk3clJjRi01V3BZV2I0dEtVT3FzNURwQzVfVQ?oc=5",
-      "published": "2026-12-18T16:24:19Z",
-      "source": "London Stock Exchange",
-      "importance": "一般财经",
-      "market": "UK"
-    },
-    {
-      "title": "ABM Stock Barely Moves Since Reporting Q4 Earnings & Revenue Beat - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSU83cUNKaWhCTWkyYkxpX1ZPSlE5Unl0SVNpMTI1T3k5WmtWLURDUU5jYkhvVXNsNnpMcU5VVHBPa1N3RTJqSDV3LWhhejlWTnl3S3hKZThGekM4U0lGYVdVeERtbHdEMGx6UjdRMWVDYVNaMWJaVm0weWdWcXFPMk5rbXVnZjJwM1NfUEdkbmxCTWc?oc=5",
-      "published": "2026-12-18T16:19:00Z",
-      "source": "Nasdaq",
-      "importance": "重点关注",
-      "market": "US"
-    },
-    {
-      "title": "ELAN Unveils $600 Million Buyback as Cash Flow Reshapes Its Options - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1FMSUpIWHR3b210NlkzSVlFcG94U01aTzZON1R6Nkl6YnFNTTd6M3dvdXk0Um5aMi1GV0c2M3EtQmM1WE5HY25VSUY5bEFLOGFCbFE5TmthVVVBaTBQQ2c2TF9aVVdUSlItUzdCQnQxdVVMZ0hLRTgwVEpYekRlbXV2ZV9JUTJxZEplWGdHY3NiOXg1akJzZmQ1RQ?oc=5",
-      "published": "2026-12-18T16:13:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "Should You Buy ELAN as Innovation Growth Meets a Premium Valuation? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTHpqNVNScHUwUDFBWFA5WmhtNjB3Z2Rqanp2b1BubkFvblplWjVVUFhReGRyZ0R3dl9PVFJxU3lieGNPUDFRMUE2X3RkT0l1dEhlR2ZvRFNnMVpCRjdHcDdxVW9Bb0djV0k1ZEJKM1BQUTl4akcyR18wd2JYS0RLYkNwQTlHUjhrd3kzNTd3SlJxQ1dNMG9zOQ?oc=5",
-      "published": "2026-12-18T16:12:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "U.S. Stocks Extending Recent Upward Trend - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MQWQzUEJVUGtZVGpCdGI2R1JiWGw3Q3BRWHdDS3NWd1laaE15WE1ZWk5UMDB4Z01aRXV5enNiV3p3dURIS2RLNk9iSDNjOGNoYUZyRFdLSmN4T1lqQlBpdzh6TFFqTG4ta2dLbkZWR25UbVFJbVFRc0V2Zw?oc=5",
-      "published": "2026-12-18T15:55:00Z",
-      "source": "Nasdaq",
-      "importance": "一般财经",
-      "market": "US"
-    },
-    {
-      "title": "HKEX broadens Tech 100 ecosystem leveraged, inverse products - Structured Retail Products",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeE1VVG9oSjhwdUV3dTNzRHFmQWhoV1N6UHFVM2dIVEJNZXpVd3h2NjFzaGowcmJOQm9IYm1LMGJEbTJSa0RibnotXzZ1TmVZQnRwZkdya0E5ZHFva055SlhaNW44R2o0SUVSWUNZSGR5dTF6WGtMMFVOZm1jcDlZSm1vZ3h3RHo0NW9yX053MjVTeXg3YzNtU21NVFQ5bVRMTmRYTEZTTEduUG9KblBjT095YXMwQQ?oc=5",
-      "published": "2026-12-18T15:52:02Z",
-      "source": "Structured Retail Products",
-      "importance": "一般财经",
-      "market": "HK"
-    },
-    {
-      "title": "Bank of England axed Churchill from £5 note after ‘skewed’ polling - The Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOelVDMkE4TjBlUkUtYzhZTXEyWjdZS0c2NGFaMWZmenZONU5IeDN6MUVKSi1tcnJEUTZyS1hLZnAyWWd3bWx6REFuRHJ6Zl9OZnQ2dFRIVmtRaHF0THl2bExydG5PV0lGM0JNS3lEcGFKc2FwcjRIWXFHQzJhNzhYaU5pa1ZZV0drb3BrRXNrN3V4MXpldWV0U3JTejNmUERtbXk3bTNIUVRsUzg?oc=5",
-      "published": "2026-12-18T15:52:00Z",
-      "source": "The Telegraph",
-      "importance": "一般财经",
-      "market": "UK"
     }
   ]
 }
